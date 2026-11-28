@@ -161,9 +161,9 @@
             
             <tag> 科普 </tag>
             
-            <tag> 计算机科学 </tag>
-            
             <tag> 算法 </tag>
+            
+            <tag> 计算机科学 </tag>
             
             <tag> 计算复杂性 </tag>
             
@@ -450,9 +450,9 @@
             
             <tag> 能源 </tag>
             
-            <tag> 发电 </tag>
-            
             <tag> 热力学 </tag>
+            
+            <tag> 发电 </tag>
             
             <tag> 热电效应 </tag>
             
@@ -485,13 +485,13 @@
       
         <tags>
             
-            <tag> 计算机科学 </tag>
-            
-            <tag> 算法 </tag>
-            
             <tag> 数学 </tag>
             
             <tag> 概率论 </tag>
+            
+            <tag> 算法 </tag>
+            
+            <tag> 计算机科学 </tag>
             
         </tags>
       
@@ -518,13 +518,13 @@
             
             <tag> 科普 </tag>
             
-            <tag> 热力学 </tag>
-            
             <tag> 自然对流 </tag>
             
             <tag> 传热学 </tag>
             
             <tag> 流体力学 </tag>
+            
+            <tag> 热力学 </tag>
             
         </tags>
       
@@ -582,11 +582,11 @@
             
             <tag> 能源 </tag>
             
+            <tag> 热力学 </tag>
+            
             <tag> 发电 </tag>
             
             <tag> 热力循环 </tag>
-            
-            <tag> 热力学 </tag>
             
             <tag> 电力系统 </tag>
             
@@ -969,13 +969,13 @@
       
         <tags>
             
-            <tag> 科普组第1小组 </tag>
-            
             <tag> 数学 </tag>
             
             <tag> 证明 </tag>
             
             <tag> 圆周率 </tag>
+            
+            <tag> 科普组第1小组 </tag>
             
         </tags>
       
@@ -1240,9 +1240,9 @@
       
         <tags>
             
-            <tag> 生物学 </tag>
-            
             <tag> 翻译 </tag>
+            
+            <tag> 生物学 </tag>
             
             <tag> 基因 </tag>
             
@@ -1337,11 +1337,11 @@
       
         <tags>
             
+            <tag> 文化 </tag>
+            
             <tag> 哲学 </tag>
             
             <tag> 中国传统哲学 </tag>
-            
-            <tag> 文化 </tag>
             
         </tags>
       
@@ -1395,11 +1395,11 @@
       
         <tags>
             
+            <tag> 科普组第1小组 </tag>
+            
             <tag> 空气动力学 </tag>
             
             <tag> 汽车 </tag>
-            
-            <tag> 科普组第1小组 </tag>
             
         </tags>
       
@@ -1424,6 +1424,8 @@
       
         <tags>
             
+            <tag> 科普组第16小组 </tag>
+            
             <tag> 哲学 </tag>
             
             <tag> 人文历史 </tag>
@@ -1431,8 +1433,6 @@
             <tag> 神学 </tag>
             
             <tag> 宗教 </tag>
-            
-            <tag> 科普组第16小组 </tag>
             
         </tags>
       
@@ -1490,9 +1490,9 @@
       
         <tags>
             
-            <tag> 生物学 </tag>
-            
             <tag> 科普组第1小组 </tag>
+            
+            <tag> 生物学 </tag>
             
             <tag> 荧光蛋白 </tag>
             
@@ -1556,11 +1556,11 @@
       
         <tags>
             
+            <tag> 科普组第16小组 </tag>
+            
             <tag> 哲学 </tag>
             
             <tag> 人文历史 </tag>
-            
-            <tag> 科普组第16小组 </tag>
             
             <tag> 古希腊 </tag>
             
@@ -1647,9 +1647,9 @@
       
         <tags>
             
-            <tag> 生物学 </tag>
-            
             <tag> 科普组第1小组 </tag>
+            
+            <tag> 生物学 </tag>
             
             <tag> 基因 </tag>
             
@@ -1678,9 +1678,9 @@
       
         <tags>
             
-            <tag> 生物学 </tag>
-            
             <tag> 科普组第8小组 </tag>
+            
+            <tag> 生物学 </tag>
             
             <tag> 古生物学 </tag>
             
@@ -1709,15 +1709,15 @@
       
         <tags>
             
-            <tag> 文化 </tag>
-            
-            <tag> 科普组第16小组 </tag>
-            
             <tag> 经济学 </tag>
             
             <tag> 消费 </tag>
             
+            <tag> 文化 </tag>
+            
             <tag> 社会 </tag>
+            
+            <tag> 科普组第16小组 </tag>
             
         </tags>
       
@@ -1742,13 +1742,13 @@
       
         <tags>
             
-            <tag> 历史 </tag>
-            
             <tag> 科普组第8小组 </tag>
             
             <tag> 天文学 </tag>
             
             <tag> 航天 </tag>
+            
+            <tag> 历史 </tag>
             
         </tags>
       
@@ -1773,9 +1773,9 @@
       
         <tags>
             
-            <tag> 生物学 </tag>
-            
             <tag> 科普组第1小组 </tag>
+            
+            <tag> 生物学 </tag>
             
             <tag> 蛋白质 </tag>
             
@@ -1804,9 +1804,9 @@
       
         <tags>
             
-            <tag> 生物学 </tag>
-            
             <tag> 科普组第1小组 </tag>
+            
+            <tag> 生物学 </tag>
             
             <tag> 大脑 </tag>
             
@@ -2873,11 +2873,11 @@
       
         <tags>
             
+            <tag> 历史 </tag>
+            
             <tag> 人类简史 </tag>
             
             <tag> 智人 </tag>
-            
-            <tag> 历史 </tag>
             
         </tags>
       
@@ -3026,11 +3026,11 @@
       
         <tags>
             
+            <tag> 历史 </tag>
+            
             <tag> 人类简史 </tag>
             
             <tag> 智人 </tag>
-            
-            <tag> 历史 </tag>
             
         </tags>
       
@@ -3243,11 +3243,11 @@
       
         <tags>
             
-            <tag> 进化 </tag>
-            
             <tag> 科普 </tag>
             
             <tag> 生物学 </tag>
+            
+            <tag> 进化 </tag>
             
             <tag> 物种 </tag>
             
@@ -3307,9 +3307,9 @@
       
         <tags>
             
-            <tag> 生物学 </tag>
-            
             <tag> 科普组第1小组 </tag>
+            
+            <tag> 生物学 </tag>
             
             <tag> 传染病 </tag>
             
@@ -3873,11 +3873,11 @@
       
         <tags>
             
-            <tag> 科普 </tag>
-            
             <tag> 化学 </tag>
             
             <tag> 自然科学 </tag>
+            
+            <tag> 科普 </tag>
             
             <tag> 理论 </tag>
             
