@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-27T19:29:42+00:00",
+  "updated_at": "2026-11-28T18:16:00+00:00",
   "providers": {
     "bing": {
-      "date": "2026-11-28",
-      "title": "捷克布拉格老城区与伏尔塔瓦河 ",
-      "headline": "捷克布拉格老城区与伏尔塔瓦河 ",
-      "subtitle": "跨越时光的桥梁",
-      "description": "从莱特纳公园望去，秋色中的布拉格沿捷克伏尔塔瓦河两岸铺展。照片中，河水穿过历史悠久的老城区和小城区，从前景的马内斯桥下流过。如今，伏尔塔瓦河上横跨着许多美丽的桥梁，但数百年间只有一座查理大桥，即照片中从下往上数第二座桥。1357年，查理四世在位期间，这座桥奠下第一块基石；直到1841年，它都是步行过河的唯一通道。如今，石拱、哥特式桥塔和桥上的雕像吸引大批游客，想拍到好照片，最好黎明时就来。也可以继续走到下一座军团桥，那里人少一些，还能欣赏布拉格国家剧院、布拉格城堡和热闹的查理大桥。\n伏尔塔瓦河在桥拱下露出的浅色弧线，不像另一排桥洞，其实是拱券和桥墩在水里的倒影。水面平下来，石拱的半圆被补齐，看着就多了一圈。查理大桥的桥墩还特意把迎水端做成尖角，像船头一样把水流分开，减少冲刷和漂浮物撞击。传说奠基时还往灰浆里掺了鸡蛋，近年的取样分析确实发现过蛋白质痕迹。老桥全长约516米，桥面铺着花岗岩块，后来为限制车马震动，1965年起主要留给行人通行。",
-      "copyright": "© Lara_Uhryn/Getty Images",
-      "source_page_url": "https://bing.ee123.net/img/?date=20261128&size=1920x1080&imgtype=jpg&type=json",
-      "source_image_url": "https://cn.bing.com/th?id=OHR.VltavaPrague_ZH-CN9898139716_1920x1080.jpg",
-      "fetched_url": "https://cn.bing.com/th?id=OHR.VltavaPrague_ZH-CN9898139716_1920x1080.jpg",
+      "date": "2026-11-29",
+      "title": "俯瞰挪威特罗姆瑟的索马若伊大桥 ",
+      "headline": "俯瞰挪威特罗姆瑟的索马若伊大桥 ",
+      "subtitle": "掠过海面",
+      "description": "索马若伊大桥在路灯照耀下横跨狭窄的挪威海海峡，是通往同名渔岛的唯一公路。远远望去，白沙滩和碧绿海水或许会让你以为身处热带。但索马若伊岛位于北极圈以北，桥下流淌的是冰冷的海水。\n这里的自然景象对比鲜明：5月至7月，午夜太阳带来连续69天的日照；11月至次年1月，极夜又让岛屿陷入黑暗。无论何时到访，大自然都会献上精彩演出：冬季追逐北极光，夏季探索峡湾、北极风光和野生动物。这座单车道桥梁连接着偏远的索马若伊岛和邻近面积大得多的山地岛屿克瓦尔岛，后者位于挪威北部海岸外。",
+      "copyright": "© Roberto Moiola/Sysaworld/Getty Images",
+      "source_page_url": "https://bing.ee123.net/img/?date=20261129&size=1920x1080&imgtype=jpg&type=json",
+      "source_image_url": "https://cn.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_1920x1080.jpg",
+      "fetched_url": "https://cn.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_1920x1080.jpg",
       "mime": "image/jpeg",
-      "local_url": "/images/daily/bing-2026-11-28-f7bd179d4671.jpg",
-      "image_path": "/images/daily/bing-2026-11-28-f7bd179d4671.jpg",
-      "bytes": 337300,
-      "sha256": "f7bd179d467159ee8a01de7e6961ead9cf439e599adaf947c8a249f4624fc640"
+      "local_url": "/images/daily/bing-2026-11-29-e5969d7bc08b.jpg",
+      "image_path": "/images/daily/bing-2026-11-29-e5969d7bc08b.jpg",
+      "bytes": 336934,
+      "sha256": "e5969d7bc08b0b4dd127f80d6a63c524116e912670572c8394714f35195e5224"
     },
     "apod": {
       "date": "2026-09-29",
@@ -37,19 +37,19 @@
       "sha256": "5b2ab38fe6757cb9e8423fddb427e4ce6f8e40aeeef131a29f5aea87131579e9"
     },
     "wikipedia": {
-      "date": "2026-11-28",
-      "title": "German: Blick auf Dresden bei Vollmondschein View of Dresden by Moonlight title QS:P1476,de:\"Blick auf Dresden bei Vollmondschein \" label QS:Lde,\"Blick auf Dresden bei Vollmondschein \" label QS:Lhu,\"Drezda kilátása a Holdfényben\" label QS:Lnb,\"Dresden i måneskinn\" label QS:Lnl,\"zicht op Dresen bij manenschijn\" label QS:Lfr,\"Vue de Dresde au clair de lune\" label QS:Lpt,\"Vista de Dresden ao luar\" label QS:Len,\"View of Dresden by Moonlight\" label QS:Lhy,\"Դրեզդենի տեսքը լուսնի լույսի ներքո\" label QS:Lda,\"vue på Dresden ved måneskin\"",
-      "description": "",
-      "copyright": "Johan Christian Dahl · Google Arts & Culture: Home page – Image · Public domain",
-      "article_url": "https://commons.wikimedia.org/wiki/File:Johan_Christian_Dahl_-_View_of_Dresden_by_Moonlight_-_Google_Art_Project.jpg",
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Johan_Christian_Dahl_-_View_of_Dresden_by_Moonlight_-_Google_Art_Project.jpg",
-      "source_image_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Johan_Christian_Dahl_-_View_of_Dresden_by_Moonlight_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "fetched_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Johan_Christian_Dahl_-_View_of_Dresden_by_Moonlight_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "date": "2026-11-29",
+      "title": "Small pearl-bordered fritillary (Boloria selene) female Obrovisko",
+      "description": "Small pearl-bordered fritillary ( Boloria selene ) female, second brood, Obrovisko, Muráň, Slovakia",
+      "copyright": "Charles J. Sharp · Own work , from Sharp Photography, sharpphotography.co.uk · CC BY-SA 4.0",
+      "article_url": "https://commons.wikimedia.org/wiki/File:Small_pearl-bordered_fritillary_(Boloria_selene)_female_Obrovisko.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Small_pearl-bordered_fritillary_(Boloria_selene)_female_Obrovisko.jpg",
+      "source_image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Small_pearl-bordered_fritillary_%28Boloria_selene%29_female_Obrovisko.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "fetched_url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Small_pearl-bordered_fritillary_%28Boloria_selene%29_female_Obrovisko.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "mime": "image/jpeg",
-      "local_url": "/images/daily/wikipedia-2026-11-28-32307395d36a.jpg",
-      "image_path": "/images/daily/wikipedia-2026-11-28-32307395d36a.jpg",
-      "bytes": 2665125,
-      "sha256": "32307395d36a3506b568fa3150fca29a8be5f98480e26ef80f1ecc22cb30c6d5"
+      "local_url": "/images/daily/wikipedia-2026-11-29-2c1f28c1c5b5.jpg",
+      "image_path": "/images/daily/wikipedia-2026-11-29-2c1f28c1c5b5.jpg",
+      "bytes": 11781628,
+      "sha256": "2c1f28c1c5b5325151e82d234402da0fa9d7ae49a913f753e8ce7be5818b5708"
     }
   }
 }
