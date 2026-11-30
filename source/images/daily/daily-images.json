@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T18:43:37+00:00",
+  "updated_at": "2026-11-30T23:26:30+00:00",
   "providers": {
     "bing": {
-      "date": "2026-11-30",
-      "title": "奎雷英，特罗特尼什半岛，斯凯岛，苏格兰 ",
-      "headline": "奎雷英，特罗特尼什半岛，斯凯岛，苏格兰 ",
-      "subtitle": "滑移中的斯凯岛",
-      "description": "圣安德鲁日快乐！值此苏格兰节日，我们来欣赏斯凯岛上一片宛如异世的景观，它由古老的山体滑坡塑造。数百万年前，厚重的熔岩层覆盖在较软的黏土和岩石之上，随后逐渐向海边滑移，在斯凯岛最北端的特罗特尼什半岛留下陡坡、隐秘的高地和嶙峋的岩石。\n今天照片中的主角是奎雷英，这里的滑坡至今仍以每年数厘米的速度移动。其名称源自古诺尔斯语；相传过去农民曾利用这里奇特的地形，把牛藏起来躲避维京人的劫掠。斯凯岛位于苏格兰本土西海岸外，遍布荒野、古堡和如画的村庄，正适合在此举杯庆祝苏格兰的守护圣人。",
-      "copyright": "© Matt Anderson Photography/Getty Images",
-      "source_page_url": "https://bing.ee123.net/img/?date=20261130&size=1920x1080&imgtype=jpg&type=json",
-      "source_image_url": "https://cn.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_1920x1080.jpg",
-      "fetched_url": "https://cn.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_1920x1080.jpg",
+      "date": "2026-12-01",
+      "title": "帝企鹅，毛德皇后地，南极洲 ",
+      "headline": "帝企鹅，毛德皇后地，南极洲 ",
+      "subtitle": "帝企鹅的家园",
+      "description": "还有谁比这群帝企鹅更适合向我们送上南极洲日的祝福？它们是这片冰封大陆最具代表性的物种之一。人类在这里的活动仅限于科考站和考察任务，而帝企鹅早已学会适应南极洲严酷的气候。浓密的羽毛和厚厚的脂肪层帮它们御寒。这群善于合作的伙伴还懂得分享温暖：它们挤成一团，不断轮换位置，让每只企鹅都有机会待在最暖和的中央。\n12月1日是1959年《南极条约》签署的纪念日。条约旨在保护这片地球最南端的大陆，供科学研究与和平利用。每年都有数千名科学家来到这里，开展包括气候变化在内的各领域研究。气候变化正是帝企鹅繁殖和养育幼崽所依赖的海冰面临的最大威胁。\n帝企鹅肚子上的白毛看着像反光，其实能减少热量往外跑。背上的黑毛也不是随便长的。它下水后更容易吸热，帮身体回温。它们还能把鼻孔里的热量留住，少让冷空气带走水分。脚掌有特殊的血管排布，像贴着冰的暖水管，热血流下去会先被回流的血捂一遍。帝企鹅不筑巢，雄鸟把蛋放在脚背上，用腹部的皮褶盖住。它可禁食约两个月，靠脂肪撑过孵蛋期。幼崽出生后，父母会轮流下海觅食。帝企鹅也是现存体型最大的企鹅，站立高度可超过1米。",
+      "copyright": "© Stefan Christmann/Nature Picture Library",
+      "source_page_url": "https://bing.ee123.net/img/?date=20261201&size=1920x1080&imgtype=jpg&type=json",
+      "source_image_url": "https://cn.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_1920x1080.jpg",
+      "fetched_url": "https://cn.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_1920x1080.jpg",
       "mime": "image/jpeg",
-      "local_url": "/images/daily/bing-2026-11-30-a1102b016e74.jpg",
-      "image_path": "/images/daily/bing-2026-11-30-a1102b016e74.jpg",
-      "bytes": 335009,
-      "sha256": "a1102b016e741b99c4be9b5ab613ed7edf04a4b1da6831e1a3d33f216dd48b4f"
+      "local_url": "/images/daily/bing-2026-12-01-8a142b0711d2.jpg",
+      "image_path": "/images/daily/bing-2026-12-01-8a142b0711d2.jpg",
+      "bytes": 339320,
+      "sha256": "8a142b0711d200b05d981624897d543873f477c6a1d133054d11c2162181d512"
     },
     "apod": {
       "date": "2026-09-29",
@@ -37,19 +37,19 @@
       "sha256": "5b2ab38fe6757cb9e8423fddb427e4ce6f8e40aeeef131a29f5aea87131579e9"
     },
     "wikipedia": {
-      "date": "2026-11-30",
-      "title": "Lady Cockburn and her Three Eldest Sons title QS:P1476,en:\"Lady Cockburn and her Three Eldest Sons \" label QS:Len,\"Lady Cockburn and her Three Eldest Sons \" label QS:Les,\"Retrato de Lady Cockburn con sus tres hijos\" label QS:Lja,\"コウバーン夫人と三人の息子たち\" label QS:Lfr,\"Lady Cockburn et ses enfants\" label QS:Lsv,\"Lady Cockburn och hennes tre äldsta söner\" label QS:Lml,\"ലേഡി കോക്ബേൺ ആൻഡ് ഹെർ ത്രീ എൽഡെസ്റ്റ് സൺസ്\" label QS:Lru,\"Леди Коберн и трое её старших сыновей\" label QS:Larz,\"السيده كوكبيرن وابناؤها الثلاثه الاكبر\"",
-      "description": "",
-      "copyright": "Joshua Reynolds · The Yorck Project (2002) 10.000 Meisterwerke der Malerei (DVD-ROM), distributed by DIRECTMEDIA Publishing GmbH. ISBN : 3936122202 . · Public domain",
-      "article_url": "https://commons.wikimedia.org/wiki/File:Sir_Joshua_Reynolds_-_Lady_Cockburn_and_Her_Three_Eldest_Sons_(1773-1775).jpg",
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Sir_Joshua_Reynolds_-_Lady_Cockburn_and_Her_Three_Eldest_Sons_(1773-1775).jpg",
-      "source_image_url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Sir_Joshua_Reynolds_-_Lady_Cockburn_and_Her_Three_Eldest_Sons_%281773-1775%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "fetched_url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Sir_Joshua_Reynolds_-_Lady_Cockburn_and_Her_Three_Eldest_Sons_%281773-1775%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "date": "2026-12-01",
+      "title": "Camp - Notes on Fashion at the Met - Gucci and Louis Vuitton (73828)",
+      "description": "Two white mannequins with haute couture clothes. Left by Gucci/Dapper Dan, 2018. Right by Louis Vuitton/Kim Jones, autumn/winter 2018-19 Camp:Notes on Fashion exhibit at the Metropolitan Museum of Art , Manhattan, New York City, New York, US.",
+      "copyright": "Rhododendrites · Own work · Public domain",
+      "article_url": "https://commons.wikimedia.org/wiki/File:Camp_-_Notes_on_Fashion_at_the_Met_-_Gucci_and_Louis_Vuitton_(73828).jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Camp_-_Notes_on_Fashion_at_the_Met_-_Gucci_and_Louis_Vuitton_(73828).jpg",
+      "source_image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Camp_-_Notes_on_Fashion_at_the_Met_-_Gucci_and_Louis_Vuitton_%2873828%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "fetched_url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Camp_-_Notes_on_Fashion_at_the_Met_-_Gucci_and_Louis_Vuitton_%2873828%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "mime": "image/jpeg",
-      "local_url": "/images/daily/wikipedia-2026-11-30-9900bf127577.jpg",
-      "image_path": "/images/daily/wikipedia-2026-11-30-9900bf127577.jpg",
-      "bytes": 13407406,
-      "sha256": "9900bf127577866a7f9241a15eb81e6fd8ad224b7b410ab9e7ac48310daac003"
+      "local_url": "/images/daily/wikipedia-2026-12-01-4826502a53f8.jpg",
+      "image_path": "/images/daily/wikipedia-2026-12-01-4826502a53f8.jpg",
+      "bytes": 7680185,
+      "sha256": "4826502a53f81e5f9fb565f83e16cee3387513ebdc369990fd7e6ff54dbe703b"
     }
   }
 }
