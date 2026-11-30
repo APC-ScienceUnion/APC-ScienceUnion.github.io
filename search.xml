@@ -192,9 +192,9 @@
             
             <tag> 科普 </tag>
             
-            <tag> 计算机科学 </tag>
-            
             <tag> 算法 </tag>
+            
+            <tag> 计算机科学 </tag>
             
             <tag> 计算复杂性 </tag>
             
@@ -516,13 +516,13 @@
       
         <tags>
             
-            <tag> 计算机科学 </tag>
-            
-            <tag> 算法 </tag>
-            
             <tag> 数学 </tag>
             
             <tag> 概率论 </tag>
+            
+            <tag> 算法 </tag>
+            
+            <tag> 计算机科学 </tag>
             
         </tags>
       
@@ -1000,13 +1000,13 @@
       
         <tags>
             
-            <tag> 科普组第1小组 </tag>
-            
             <tag> 数学 </tag>
             
             <tag> 证明 </tag>
             
             <tag> 圆周率 </tag>
+            
+            <tag> 科普组第1小组 </tag>
             
         </tags>
       
@@ -1031,9 +1031,9 @@
       
         <tags>
             
-            <tag> 科普组第24小组 </tag>
-            
             <tag> 天文学 </tag>
+            
+            <tag> 科普组第24小组 </tag>
             
             <tag> 航天 </tag>
             
@@ -1091,9 +1091,9 @@
       
         <tags>
             
-            <tag> 科普组第24小组 </tag>
-            
             <tag> 天文学 </tag>
+            
+            <tag> 科普组第24小组 </tag>
             
             <tag> 宇宙 </tag>
             
@@ -1184,9 +1184,9 @@
       
         <tags>
             
-            <tag> 科普组第24小组 </tag>
-            
             <tag> 天文学 </tag>
+            
+            <tag> 科普组第24小组 </tag>
             
             <tag> 恒星 </tag>
             
@@ -1397,9 +1397,9 @@
       
         <tags>
             
-            <tag> 科普组第24小组 </tag>
-            
             <tag> 天文学 </tag>
+            
+            <tag> 科普组第24小组 </tag>
             
             <tag> 恒星 </tag>
             
@@ -1426,11 +1426,11 @@
       
         <tags>
             
+            <tag> 科普组第1小组 </tag>
+            
             <tag> 空气动力学 </tag>
             
             <tag> 汽车 </tag>
-            
-            <tag> 科普组第1小组 </tag>
             
         </tags>
       
@@ -1556,13 +1556,13 @@
       
         <tags>
             
-            <tag> 科普组第24小组 </tag>
-            
             <tag> 天文学 </tag>
             
             <tag> 地球 </tag>
             
             <tag> 月球 </tag>
+            
+            <tag> 科普组第24小组 </tag>
             
         </tags>
       
@@ -1645,6 +1645,8 @@
       
         <tags>
             
+            <tag> 科普组第24小组 </tag>
+            
             <tag> 颜色心理学 </tag>
             
             <tag> 心理学 </tag>
@@ -1652,8 +1654,6 @@
             <tag> 设计 </tag>
             
             <tag> 用户体验 </tag>
-            
-            <tag> 科普组第24小组 </tag>
             
         </tags>
       
@@ -1926,9 +1926,9 @@
       
         <tags>
             
-            <tag> 科普组第24小组 </tag>
-            
             <tag> 天文学 </tag>
+            
+            <tag> 科普组第24小组 </tag>
             
             <tag> 白矮星 </tag>
             
@@ -2757,9 +2757,9 @@
       
         <tags>
             
-            <tag> 科普组第24小组 </tag>
-            
             <tag> 天文学 </tag>
+            
+            <tag> 科普组第24小组 </tag>
             
             <tag> 历法 </tag>
             
@@ -2964,9 +2964,9 @@
       
         <tags>
             
-            <tag> 科普组第24小组 </tag>
-            
             <tag> 天文学 </tag>
+            
+            <tag> 科普组第24小组 </tag>
             
             <tag> 天体表 </tag>
             
@@ -3115,11 +3115,11 @@
       
         <tags>
             
-            <tag> 新型冠状病毒 </tag>
+            <tag> 医学 </tag>
             
             <tag> 传染病 </tag>
             
-            <tag> 医学 </tag>
+            <tag> 新型冠状病毒 </tag>
             
         </tags>
       
@@ -3144,9 +3144,9 @@
       
         <tags>
             
-            <tag> 科普组第24小组 </tag>
-            
             <tag> 天文学 </tag>
+            
+            <tag> 科普组第24小组 </tag>
             
             <tag> 历法 </tag>
             
@@ -3342,11 +3342,11 @@
             
             <tag> 科普组第1小组 </tag>
             
-            <tag> 传染病 </tag>
-            
             <tag> 公共卫生 </tag>
             
             <tag> 鼠疫 </tag>
+            
+            <tag> 传染病 </tag>
             
         </tags>
       
@@ -3499,9 +3499,9 @@
       
         <tags>
             
-            <tag> 科普组第24小组 </tag>
-            
             <tag> 天文学 </tag>
+            
+            <tag> 科普组第24小组 </tag>
             
             <tag> 历法 </tag>
             
@@ -3563,9 +3563,9 @@
       
         <tags>
             
-            <tag> 科普组第24小组 </tag>
-            
             <tag> 天文学 </tag>
+            
+            <tag> 科普组第24小组 </tag>
             
             <tag> 星空 </tag>
             
@@ -4282,9 +4282,9 @@
             
             <tag> 地球 </tag>
             
-            <tag> 行星 </tag>
-            
             <tag> 太阳 </tag>
+            
+            <tag> 行星 </tag>
             
             <tag> 节气 </tag>
             
