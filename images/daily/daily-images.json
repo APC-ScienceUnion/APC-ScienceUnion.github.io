@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05T18:48:02+00:00",
+  "updated_at": "2026-12-06T18:45:01+00:00",
   "providers": {
     "bing": {
-      "date": "2026-12-06",
-      "title": "俯瞰多瑙河的渔人堡，布达佩斯，匈牙利 ",
-      "headline": "俯瞰多瑙河的渔人堡，布达佩斯，匈牙利 ",
-      "subtitle": "童话般的全景",
-      "description": "渔人堡高踞多瑙河畔，坐落于历史悠久的布达城堡区。从这里可以饱览布达佩斯的风光；该区是联合国教科文组织世界遗产的一部分。这座中世纪风格的建筑建于1895年至1902年，为纪念匈牙利建国一千周年而修建。它的七座塔楼象征着与公元895年匈牙利建国有关的马扎尔部落首领。在今天的图片中，渔人堡宛如童话世界里的石塔隔着蜿蜒的多瑙河，遥望醒目的匈牙利国会大厦。暮色中的布达佩斯沐浴在绚丽的晚霞下，呈现出梦幻般的电影画面。\n渔人堡看着像中世纪遗存，其实主要不是防御用的。它的石墙和塔楼多用浅色石灰岩，表面好雕，也容易风化。十九世纪末重修时，设计者借了罗马式回廊和尖顶，把观景台做成可走可停的城墙。七座塔楼看着能驻兵，实则对应部落首领的纪念设置，并不分担守卫。它在二战受损后，由原设计者的儿子参与修复。",
-      "copyright": "© ZoltanGabor/Getty Images",
-      "source_page_url": "https://bing.ee123.net/img/?date=20261206&size=1920x1080&imgtype=jpg&type=json",
-      "source_image_url": "https://cn.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_1920x1080.jpg",
-      "fetched_url": "https://cn.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_1920x1080.jpg",
+      "date": "2026-12-07",
+      "title": "喀纳斯冬日雪景，新疆，中国 ",
+      "headline": "喀纳斯冬日雪景，新疆，中国 ",
+      "subtitle": "冬日的静谧雪境",
+      "description": "在中国传统文化中，大雪意味着仲冬时节正式拉开序幕。随着气温逐渐下降，雪花纷纷飘落，大地也进入静谧的休养时节。中国各地延续着丰富的冬日习俗：北方人家忙着腌制肉食、储藏冬菜，为寒冬做好准备；人们也会围坐一桌，品尝温热滋补的时令美食，在团聚中感受冬日的温情。从迎接初雪到围炉共享家常滋味，这些传统习俗承载着中国人顺应时节、珍惜生活的朴素智慧。\n喀纳斯的雪看着松软，其实很会“省水”。云杉叶子细窄，外面还裹着一层蜡，风再干，也不容易把水分带走。冬天土一冻，根吸水变慢，树就先把气孔收小，光合作用也跟着放缓。看似整片林子停住了，实则只是把消耗压低，等回暖再接上。雪落在这种针叶上，也更容易滑下，不容易压断枝条。\n坐落于新疆阿尔泰山脉深处的喀纳斯，在冬日展现出别样的壮美。连绵的雪峰高耸入云，覆满白雪的云杉林沿着山峦铺展，蜿蜒的河流穿行于静谧的雪谷之间。薄雾轻轻掠过冰雪覆盖的原野，为山林与河谷蒙上一层朦胧诗意。粉紫色的天空映衬着皑皑雪山，天地仿佛化作一幅清冷而梦幻的冬日画卷。",
+      "copyright": "© HuanPhoto/Shutterstock",
+      "source_page_url": "https://bing.ee123.net/img/?date=20261207&size=1920x1080&imgtype=jpg&type=json",
+      "source_image_url": "https://cn.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_1920x1080.jpg",
+      "fetched_url": "https://cn.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_1920x1080.jpg",
       "mime": "image/jpeg",
-      "local_url": "/images/daily/bing-2026-12-06-97ee01b47e44.jpg",
-      "image_path": "/images/daily/bing-2026-12-06-97ee01b47e44.jpg",
-      "bytes": 331238,
-      "sha256": "97ee01b47e4451a90e0994f8bb107ac45e354d9bf88e2e21778a31eed27cafa3"
+      "local_url": "/images/daily/bing-2026-12-07-49726efce683.jpg",
+      "image_path": "/images/daily/bing-2026-12-07-49726efce683.jpg",
+      "bytes": 342114,
+      "sha256": "49726efce683d71faddabae5690c5b3d2a64e370053217c17f4e9f70629e49b9"
     },
     "apod": {
       "date": "2026-09-29",
@@ -37,19 +37,19 @@
       "sha256": "5b2ab38fe6757cb9e8423fddb427e4ce6f8e40aeeef131a29f5aea87131579e9"
     },
     "wikipedia": {
-      "date": "2026-12-06",
-      "title": "HMS Dreadnought 1906 H61017",
-      "description": "HMS Dreadnought (British Battleship, 1906) underway, circa 1906-07; Removed caption read: Photo # NH 61017 HMS Dreadnought (British battleship, 1906)",
-      "copyright": "Adam Cuerden · U.S. Naval Historical Center · Public domain",
-      "article_url": "https://commons.wikimedia.org/wiki/File:HMS_Dreadnought_1906_H61017.jpg",
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:HMS_Dreadnought_1906_H61017.jpg",
-      "source_image_url": "https://upload.wikimedia.org/wikipedia/commons/6/62/HMS_Dreadnought_1906_H61017.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "fetched_url": "https://upload.wikimedia.org/wikipedia/commons/6/62/HMS_Dreadnought_1906_H61017.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "date": "2026-12-07",
+      "title": "Polynesian flying fox (Pteropus tonganus) in flight Taveuni",
+      "description": "Polynesian flying fox ( Pteropus tonganus ) in flight, Taveuni, Fiji",
+      "copyright": "Charles J. Sharp · Own work , from Sharp Photography, sharpphotography.co.uk · CC BY-SA 4.0",
+      "article_url": "https://commons.wikimedia.org/wiki/File:Polynesian_flying_fox_(Pteropus_tonganus)_in_flight_Taveuni.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Polynesian_flying_fox_(Pteropus_tonganus)_in_flight_Taveuni.jpg",
+      "source_image_url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Polynesian_flying_fox_%28Pteropus_tonganus%29_in_flight_Taveuni.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "fetched_url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Polynesian_flying_fox_%28Pteropus_tonganus%29_in_flight_Taveuni.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "mime": "image/jpeg",
-      "local_url": "/images/daily/wikipedia-2026-12-06-8f7582e0c002.jpg",
-      "image_path": "/images/daily/wikipedia-2026-12-06-8f7582e0c002.jpg",
-      "bytes": 3343660,
-      "sha256": "8f7582e0c0022a4980ebe0b75a2ad35275a9f9738ff1f3c2a4c7f9f9865c7afd"
+      "local_url": "/images/daily/wikipedia-2026-12-07-495006f070fb.jpg",
+      "image_path": "/images/daily/wikipedia-2026-12-07-495006f070fb.jpg",
+      "bytes": 5336275,
+      "sha256": "495006f070fb03a12d43ca009cc3c2c27b4e53acda35c81f6445a94cf6b74a42"
     }
   }
 }
