@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-07T23:51:19+00:00",
+  "updated_at": "2026-12-08T21:57:52+00:00",
   "providers": {
     "bing": {
-      "date": "2026-12-08",
-      "title": "北极光下白雪覆盖的森林，莱维，拉普兰，芬兰 ",
-      "headline": "北极光下白雪覆盖的森林，莱维，拉普兰，芬兰 ",
-      "subtitle": "北极光之舞",
-      "description": "在北极圈以北，芬兰拉普兰漫长的冬夜为绚丽的北极光提供了一片漆黑的天幕。带电的太阳粒子撞击地球高层大气中的气体，便形成了这场夜空奇观。在这一地区，一年中大约有200个夜晚可以观赏到北极光。这里白雪覆盖的常青树林中，还生长着这个季节最为人熟悉的象征之一：圣诞树。在今天的图片中，莱维一棵覆满白雪的常青树上方，明亮的绿色光带掠过夜空，宛如雪景球中的冬日世界。\n圣诞树这类常青树，冬天不把针叶一次落光。针叶外面裹着一层蜡，气孔还往里凹，风再干，水分也不容易跑掉。细胞里积着糖和树脂，像给汁液加了防冻料，结冰时也不容易撑破。看着满树厚雪，其实树并没有停摆，只是把生长放得很慢。雪压弯枝条后，针叶仍能在回暖时继续做光合作用，一棵树可保留针叶数年。",
-      "copyright": "© Roberto Moiola/Getty Images",
-      "source_page_url": "https://bing.ee123.net/img/?date=20261208&size=1920x1080&imgtype=jpg&type=json",
-      "source_image_url": "https://cn.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_1920x1080.jpg",
-      "fetched_url": "https://cn.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_1920x1080.jpg",
+      "date": "2026-12-09",
+      "title": "阿波罗神庙，锡德古城，安塔利亚，土耳其 ",
+      "headline": "阿波罗神庙，锡德古城，安塔利亚，土耳其 ",
+      "subtitle": "历史的金色光芒",
+      "description": "在土耳其安塔利亚的地中海沿岸，古老的阿波罗神庙已矗立近2000年。神庙曾是希腊—罗马时期锡德古城的一部分，如今留存的石柱与遗迹，依然令人想起塑造了这座港口城市的古代文明。这座罗马神庙建于公元150年左右，供奉音乐、和谐与光明之神阿波罗，至今仍是当地著名的历史景点之一。在今天的图片中，历经数个世纪的石头在金色灯光和暮色中的蓝色天空下熠熠生辉，让过去与现在在充满氛围感的画面中相遇。\n阿波罗神庙能留下这些高柱，靠的不是整块石头硬撑。古罗马工匠常把柱身分成几段石鼓，叠起来再打磨。接缝处会留小孔，插进木销或金属销，防止石鼓滑动。柱子看着笔直，其实每根都带轻微鼓肚，叫卷杀，用来修正视觉上的内凹。石柱顶上的檐部也按同样办法分块拼合，靠重力和销件扣住。后来地震摇动地基，柱身可以小幅错动，再落回原位。所以今天看到的石柱，很多仍是一段段叠起来的原件。",
+      "copyright": "© ozgurdonmaz/Getty Images",
+      "source_page_url": "https://bing.ee123.net/img/?date=20261209&size=1920x1080&imgtype=jpg&type=json",
+      "source_image_url": "https://cn.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_1920x1080.jpg",
+      "fetched_url": "https://cn.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_1920x1080.jpg",
       "mime": "image/jpeg",
-      "local_url": "/images/daily/bing-2026-12-08-cbf7ea63880d.jpg",
-      "image_path": "/images/daily/bing-2026-12-08-cbf7ea63880d.jpg",
-      "bytes": 333887,
-      "sha256": "cbf7ea63880dd7695a79c619110fe6146205234ae60d0d049033ac4592ae69ac"
+      "local_url": "/images/daily/bing-2026-12-09-2cd7b0e5314a.jpg",
+      "image_path": "/images/daily/bing-2026-12-09-2cd7b0e5314a.jpg",
+      "bytes": 336357,
+      "sha256": "2cd7b0e5314a08fe268e2198a841a6d9e9dc977ca7df16d8ebe046481468ac48"
     },
     "apod": {
       "date": "2026-09-29",
@@ -37,19 +37,19 @@
       "sha256": "5b2ab38fe6757cb9e8423fddb427e4ce6f8e40aeeef131a29f5aea87131579e9"
     },
     "wikipedia": {
-      "date": "2026-12-08",
-      "title": "Edro III Shipwreck LE",
-      "description": "Abandoned rusty cargo ship Edro III near Pegeia, Paphos, Cyprus at sunrise",
-      "copyright": "This photo was taken by Anton Zelenov . Please credit this with : Photo : Anton Zelenov in the immediate vicinity of the image. If you use one of my photos, please email me (account needed) or leave me a short message on my discussion page . It would be greatly appreciated. Do not copy this image illegally by ignoring the terms of the license below, as it is not in the public domain. If you would like special permission to use, license, or purchase the image please contact me to negotiate terms. · Own work · CC BY-SA 4.0",
-      "article_url": "https://commons.wikimedia.org/wiki/File:Edro_III_Shipwreck_LE.jpg",
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Edro_III_Shipwreck_LE.jpg",
-      "source_image_url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Edro_III_Shipwreck_LE.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "fetched_url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Edro_III_Shipwreck_LE.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "date": "2026-12-09",
+      "title": "Douglas Fairbanks Jnr 4 Allan Warren",
+      "description": "Douglas Fairbanks, Jr. at his home, The Boltons, London",
+      "copyright": "Allan warren · Own work · CC BY-SA 3.0",
+      "article_url": "https://commons.wikimedia.org/wiki/File:Douglas_Fairbanks_Jnr_4_Allan_Warren.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Douglas_Fairbanks_Jnr_4_Allan_Warren.jpg",
+      "source_image_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Douglas_Fairbanks_Jnr_4_Allan_Warren.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "fetched_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Douglas_Fairbanks_Jnr_4_Allan_Warren.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "mime": "image/jpeg",
-      "local_url": "/images/daily/wikipedia-2026-12-08-d6bbf3d1af7f.jpg",
-      "image_path": "/images/daily/wikipedia-2026-12-08-d6bbf3d1af7f.jpg",
-      "bytes": 5776721,
-      "sha256": "d6bbf3d1af7f15e343765aa7b996139a32e167791e6b2a8ba8737e1d80b87e89"
+      "local_url": "/images/daily/wikipedia-2026-12-09-03f3c00226bb.jpg",
+      "image_path": "/images/daily/wikipedia-2026-12-09-03f3c00226bb.jpg",
+      "bytes": 7491197,
+      "sha256": "03f3c00226bbe72acaa29083264d8228a409839d2bf129fcb2b880b8fd159b14"
     }
   }
 }
