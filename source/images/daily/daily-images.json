@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-08T21:57:52+00:00",
+  "updated_at": "2026-12-10T00:55:35+00:00",
   "providers": {
     "bing": {
-      "date": "2026-12-09",
-      "title": "阿波罗神庙，锡德古城，安塔利亚，土耳其 ",
-      "headline": "阿波罗神庙，锡德古城，安塔利亚，土耳其 ",
-      "subtitle": "历史的金色光芒",
-      "description": "在土耳其安塔利亚的地中海沿岸，古老的阿波罗神庙已矗立近2000年。神庙曾是希腊—罗马时期锡德古城的一部分，如今留存的石柱与遗迹，依然令人想起塑造了这座港口城市的古代文明。这座罗马神庙建于公元150年左右，供奉音乐、和谐与光明之神阿波罗，至今仍是当地著名的历史景点之一。在今天的图片中，历经数个世纪的石头在金色灯光和暮色中的蓝色天空下熠熠生辉，让过去与现在在充满氛围感的画面中相遇。\n阿波罗神庙能留下这些高柱，靠的不是整块石头硬撑。古罗马工匠常把柱身分成几段石鼓，叠起来再打磨。接缝处会留小孔，插进木销或金属销，防止石鼓滑动。柱子看着笔直，其实每根都带轻微鼓肚，叫卷杀，用来修正视觉上的内凹。石柱顶上的檐部也按同样办法分块拼合，靠重力和销件扣住。后来地震摇动地基，柱身可以小幅错动，再落回原位。所以今天看到的石柱，很多仍是一段段叠起来的原件。",
-      "copyright": "© ozgurdonmaz/Getty Images",
-      "source_page_url": "https://bing.ee123.net/img/?date=20261209&size=1920x1080&imgtype=jpg&type=json",
-      "source_image_url": "https://cn.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_1920x1080.jpg",
-      "fetched_url": "https://cn.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_1920x1080.jpg",
+      "date": "2026-12-10",
+      "title": "黎明时分的黇鹿，柴郡，英格兰 ",
+      "headline": "黎明时分的黇鹿，柴郡，英格兰 ",
+      "subtitle": "荒野的呼吸",
+      "description": "在英格兰西北部的树林间，今天图片中的一只黇鹿缓缓现身。金色阳光穿过树木，映出它呼出的白气，让清晨的漫步化作迷人的景象。黇鹿身形优雅，鹿角独具特色，很容易辨认；成年雄鹿的鹿角会长得宽大而扁平。它们的毛色各异，既有常见的带斑点栗色，也有深色甚至近乎白色。几个世纪以来，黇鹿一直在林野间自由活动，在英国的林地、草原和公园中都很常见。\n黇鹿那副宽扁的角，其实每年都会掉一次。旧角脱落后，皮肤和血管先包住角柄，慢慢供出软骨，再换成骨质。生长期间外面还盖着一层短绒，像给嫩角套了软套子，碰坏了会流血。等角长硬，鹿自己拿树干蹭掉绒皮，才会露出硬角。看着像永久装备，实则这套角只陪雄鹿到繁殖季结束，来年春天再从头长起。",
+      "copyright": "© Ben Hall/Nature Picture Library",
+      "source_page_url": "https://bing.ee123.net/img/?date=20261210&size=1920x1080&imgtype=jpg&type=json",
+      "source_image_url": "https://cn.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_1920x1080.jpg",
+      "fetched_url": "https://cn.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_1920x1080.jpg",
       "mime": "image/jpeg",
-      "local_url": "/images/daily/bing-2026-12-09-2cd7b0e5314a.jpg",
-      "image_path": "/images/daily/bing-2026-12-09-2cd7b0e5314a.jpg",
-      "bytes": 336357,
-      "sha256": "2cd7b0e5314a08fe268e2198a841a6d9e9dc977ca7df16d8ebe046481468ac48"
+      "local_url": "/images/daily/bing-2026-12-10-03dbfb11e6b3.jpg",
+      "image_path": "/images/daily/bing-2026-12-10-03dbfb11e6b3.jpg",
+      "bytes": 334457,
+      "sha256": "03dbfb11e6b3a369b3eede01926f396b815c3a59e45c900f675314196b90e6fd"
     },
     "apod": {
       "date": "2026-09-29",
@@ -37,19 +37,19 @@
       "sha256": "5b2ab38fe6757cb9e8423fddb427e4ce6f8e40aeeef131a29f5aea87131579e9"
     },
     "wikipedia": {
-      "date": "2026-12-09",
-      "title": "Douglas Fairbanks Jnr 4 Allan Warren",
-      "description": "Douglas Fairbanks, Jr. at his home, The Boltons, London",
-      "copyright": "Allan warren · Own work · CC BY-SA 3.0",
-      "article_url": "https://commons.wikimedia.org/wiki/File:Douglas_Fairbanks_Jnr_4_Allan_Warren.jpg",
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Douglas_Fairbanks_Jnr_4_Allan_Warren.jpg",
-      "source_image_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Douglas_Fairbanks_Jnr_4_Allan_Warren.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "fetched_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Douglas_Fairbanks_Jnr_4_Allan_Warren.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "date": "2026-12-10",
+      "title": "Tree swallow in JBWR (25579)",
+      "description": "Tree swallow sitting on a nest box in Jamaica Bay Wildlife Refuge, Queens, New York.",
+      "copyright": "Rhododendrites · Own work · CC BY-SA 4.0",
+      "article_url": "https://commons.wikimedia.org/wiki/File:Tree_swallow_in_JBWR_(25579).jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Tree_swallow_in_JBWR_(25579).jpg",
+      "source_image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Tree_swallow_in_JBWR_%2825579%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "fetched_url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Tree_swallow_in_JBWR_%2825579%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "mime": "image/jpeg",
-      "local_url": "/images/daily/wikipedia-2026-12-09-03f3c00226bb.jpg",
-      "image_path": "/images/daily/wikipedia-2026-12-09-03f3c00226bb.jpg",
-      "bytes": 7491197,
-      "sha256": "03f3c00226bbe72acaa29083264d8228a409839d2bf129fcb2b880b8fd159b14"
+      "local_url": "/images/daily/wikipedia-2026-12-10-544d28117e52.jpg",
+      "image_path": "/images/daily/wikipedia-2026-12-10-544d28117e52.jpg",
+      "bytes": 6217112,
+      "sha256": "544d28117e52776431fcf9859e3ae711e08fafafc6e72d3a75328aa90a4d6be0"
     }
   }
 }
