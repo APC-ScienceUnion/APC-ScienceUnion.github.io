@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T00:55:35+00:00",
+  "updated_at": "2026-12-11T03:33:27+00:00",
   "providers": {
     "bing": {
-      "date": "2026-12-10",
-      "title": "黎明时分的黇鹿，柴郡，英格兰 ",
-      "headline": "黎明时分的黇鹿，柴郡，英格兰 ",
-      "subtitle": "荒野的呼吸",
-      "description": "在英格兰西北部的树林间，今天图片中的一只黇鹿缓缓现身。金色阳光穿过树木，映出它呼出的白气，让清晨的漫步化作迷人的景象。黇鹿身形优雅，鹿角独具特色，很容易辨认；成年雄鹿的鹿角会长得宽大而扁平。它们的毛色各异，既有常见的带斑点栗色，也有深色甚至近乎白色。几个世纪以来，黇鹿一直在林野间自由活动，在英国的林地、草原和公园中都很常见。\n黇鹿那副宽扁的角，其实每年都会掉一次。旧角脱落后，皮肤和血管先包住角柄，慢慢供出软骨，再换成骨质。生长期间外面还盖着一层短绒，像给嫩角套了软套子，碰坏了会流血。等角长硬，鹿自己拿树干蹭掉绒皮，才会露出硬角。看着像永久装备，实则这套角只陪雄鹿到繁殖季结束，来年春天再从头长起。",
-      "copyright": "© Ben Hall/Nature Picture Library",
-      "source_page_url": "https://bing.ee123.net/img/?date=20261210&size=1920x1080&imgtype=jpg&type=json",
-      "source_image_url": "https://cn.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_1920x1080.jpg",
-      "fetched_url": "https://cn.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_1920x1080.jpg",
+      "date": "2026-12-11",
+      "title": "喜马拉雅山群峰全景，摄于乔普塔，北阿坎德邦，印度 ",
+      "headline": "喜马拉雅山群峰全景，摄于乔普塔，北阿坎德邦，印度 ",
+      "subtitle": "礼赞大自然的巨人",
+      "description": "欢迎来到喜马拉雅山脉。这里不仅坐落着世界上一些最高的山峰，还生活着逾5000万人。这条山脉绵延约1500英里，横跨五个国家；从山麓的热带气候区，到珠穆朗玛峰和乔戈里峰（K2）严酷而冰封的峰顶，气温变化极大。这片壮观的山脉也是多条大河与数千条冰川的源头。然而，随着气候变化，冰川不断消融，冰川湖也越来越不稳定，给山区居民带来了新的危险。\n喜马拉雅山脉的峰顶发亮，其实和山体本身颜色没太大关系。夕阳斜照时，阳光要穿过更厚的大气，蓝紫光先被空气分子散开，剩下偏红的长波更容易落到雪面和裸岩上。看着像山尖自己烧起来，实则只是低角度光线挑高了最突出的几处；等太阳再落一点，红色会迅速退到更高的雪脊，最后只剩暗色轮廓。\n在国际山岳日，我们赞美这些美丽的庞然大物，同时也正视它们面临的挑战，认识到它们对世界各地社区的重要性。今天的图片拍摄于印度北部的北阿坎德邦，从乔普塔可以看到夕阳最后一抹光芒洒在加瓦尔喜马拉雅山脉的群峰上。",
+      "copyright": "© anand purohit/Getty Images",
+      "source_page_url": "https://bing.ee123.net/img/?date=20261211&size=1920x1080&imgtype=jpg&type=json",
+      "source_image_url": "https://cn.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_1920x1080.jpg",
+      "fetched_url": "https://cn.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_1920x1080.jpg",
       "mime": "image/jpeg",
-      "local_url": "/images/daily/bing-2026-12-10-03dbfb11e6b3.jpg",
-      "image_path": "/images/daily/bing-2026-12-10-03dbfb11e6b3.jpg",
-      "bytes": 334457,
-      "sha256": "03dbfb11e6b3a369b3eede01926f396b815c3a59e45c900f675314196b90e6fd"
+      "local_url": "/images/daily/bing-2026-12-11-7e1de974b4c2.jpg",
+      "image_path": "/images/daily/bing-2026-12-11-7e1de974b4c2.jpg",
+      "bytes": 333868,
+      "sha256": "7e1de974b4c2a254922dee14b659d9894f4b74f4e249c488cac6e07b65b404ec"
     },
     "apod": {
       "date": "2026-09-29",
@@ -37,19 +37,19 @@
       "sha256": "5b2ab38fe6757cb9e8423fddb427e4ce6f8e40aeeef131a29f5aea87131579e9"
     },
     "wikipedia": {
-      "date": "2026-12-10",
-      "title": "Tree swallow in JBWR (25579)",
-      "description": "Tree swallow sitting on a nest box in Jamaica Bay Wildlife Refuge, Queens, New York.",
-      "copyright": "Rhododendrites · Own work · CC BY-SA 4.0",
-      "article_url": "https://commons.wikimedia.org/wiki/File:Tree_swallow_in_JBWR_(25579).jpg",
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Tree_swallow_in_JBWR_(25579).jpg",
-      "source_image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Tree_swallow_in_JBWR_%2825579%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "fetched_url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Tree_swallow_in_JBWR_%2825579%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "date": "2026-12-11",
+      "title": "Portrait of a Man ('Léal Souvenir') title QS:P1476,en:\"Portrait of a Man ('Léal Souvenir') \" label QS:Len,\"Portrait of a Man ('Léal Souvenir') \" label QS:Les,\"Léal Souvenir\" label QS:Lhu,\"Fiatal férfi portréja\" label QS:Lsl,\"Léal Souvenir\" label QS:Lmk,\"Портрет на младич\" label QS:Leo,\"Portreto de juna viro\" label QS:Lfr,\"Léal Souvenir\" label QS:Lde,\"Porträt eines Mannes ('Léal Souvenir')\" label QS:Lpt,\"Léal Souvenir\" label QS:Len-gb,\"Léal Souvenir\" label QS:Lhy,\"Տիմոթեոս (նկար, Վան Էյկ)\" label QS:Lfa,\"چهرهٔ یک مرد جوان\" label QS:Lda,\"Timotheos\" label QS:Lro,\"Léal Souvenir\" label QS:Lja,\"ティモテオスの肖像\" label QS:Lsk,\"Podobizeň mladého muža\" label QS:Lca,\"Léal Souvenir\" label QS:Larz,\"تذكار ليال\" label QS:Lpl,\"Portret młodego mężczyzny\" label QS:Luk,\"Тимофій\" label QS:Lnl,\"Léal Souvenir\" label QS:Lla,\"Léal Souvenir\" label QS:Lsv,\"Léal Souvenir\" label QS:Lit,\"Léal Souvenir\" label QS:Lru,\"Мужской портрет\" label QS:Len-ca,\"Léal Souvenir\" label QS:Lcs,\"Podobizna mladého muže\"",
+      "description": "",
+      "copyright": "Jan van Eyck · http://www.nationalgallery.org.uk/paintings/jan-van-eyck-portrait-of-a-man-leal-souvenir · Public domain",
+      "article_url": "https://commons.wikimedia.org/wiki/File:Eyck,_Jan_van_-_Portrait_of_a_Young_Man_(Tymotheos)_-_National_Gallery,_London.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Eyck,_Jan_van_-_Portrait_of_a_Young_Man_(Tymotheos)_-_National_Gallery,_London.jpg",
+      "source_image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Eyck%2C_Jan_van_-_Portrait_of_a_Young_Man_%28Tymotheos%29_-_National_Gallery%2C_London.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "fetched_url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Eyck%2C_Jan_van_-_Portrait_of_a_Young_Man_%28Tymotheos%29_-_National_Gallery%2C_London.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "mime": "image/jpeg",
-      "local_url": "/images/daily/wikipedia-2026-12-10-544d28117e52.jpg",
-      "image_path": "/images/daily/wikipedia-2026-12-10-544d28117e52.jpg",
-      "bytes": 6217112,
-      "sha256": "544d28117e52776431fcf9859e3ae711e08fafafc6e72d3a75328aa90a4d6be0"
+      "local_url": "/images/daily/wikipedia-2026-12-11-e9dea0c61ce1.jpg",
+      "image_path": "/images/daily/wikipedia-2026-12-11-e9dea0c61ce1.jpg",
+      "bytes": 18726972,
+      "sha256": "e9dea0c61ce124819e737268ccd1af381e9489d5ac678b46eeeed400d6df539b"
     }
   }
 }
