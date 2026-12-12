@@ -19,10 +19,8 @@ Why do we get a “carb crash” after lunch? Some say the stomach steals blood 
 (Best read before lunch, in case you fall asleep halfway through.)
 {% endnote %}
 
-> Authors: 阿氯, 时光<br>
-> Reviewed by: 秋风熙, 浮槎
-
-<small>[Cover photo: A man dozes beside a bowl of spaghetti, fork still in hand.](/images/为什么人在饭后容易犯困？/cover.png)</small>
+> Authors: 阿氯, 时光
+Reviewed by: 秋风熙, 浮槎
 
 I often meet a friend for a meal. Afterwards we take turns saying how sleepy we are; sometimes we’re still eating when it hits. Online, people jokingly call it a **“carb crash.”** The more formal terms are **postprandial sleepiness** or **postprandial somnolence**.
 
