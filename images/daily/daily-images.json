@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T07:43:27+00:00",
+  "updated_at": "2026-12-15T20:22:20+00:00",
   "providers": {
     "bing": {
-      "date": "2026-12-15",
-      "title": "圣诞集市，拉芬纳峡谷，黑森林，德国 ",
-      "headline": "圣诞集市，拉芬纳峡谷，黑森林，德国 ",
-      "subtitle": "黑森林中的璀璨灯火",
-      "description": "其他圣诞集市多设在商店和教堂环绕的城镇广场，而今天图片中的集市则坐落在德国西南部巴登-符腾堡州拉芬纳峡谷陡峭而林木葱郁的山坡间。这个小集市依偎在黑森林腹地一座高耸的铁路高架桥拱券下，商贩在此售卖木制玩具、布谷鸟钟和其他当地手工艺品。美食爱好者可以循着香气来到摆满黑森林特色美食的摊位，品尝暖心美食，再喝上一杯热红酒、热巧克力或苹果酒。夜幕降临后，拉芬纳桥的拱券亮起不同颜色的灯光，为这片节日景象增添光彩；火车尚未隆隆驶过头顶，汽笛声便已沿峡谷回荡，宣告它的到来。\n拉芬纳桥的回声，和拱券本身也有关系。砖石砌出的弧面会把声波往凹侧收拢，峡谷再把一部分声音弹回来，所以汽笛听起来拖得更长。看着像灯光把桥变热闹了，其实砖缝和拱腹也在帮声音拐弯。列车经过时，车轮与钢轨的撞击声同样会钻进这些拱券里。",
-      "copyright": "© Arnulf Hettrich/Getty Images",
-      "source_page_url": "https://bing.ee123.net/img/?date=20261215&size=1920x1080&imgtype=jpg&type=json",
-      "source_image_url": "https://cn.bing.com/th?id=OHR.BlackForest_ZH-CN0985743298_1920x1080.jpg",
-      "fetched_url": "https://cn.bing.com/th?id=OHR.BlackForest_ZH-CN0985743298_1920x1080.jpg",
+      "date": "2026-12-16",
+      "title": "日出时的云杉林与群山，波克卢卡，斯洛文尼亚 ",
+      "headline": "日出时的云杉林与群山，波克卢卡，斯洛文尼亚 ",
+      "subtitle": "白雪与山辉",
+      "description": "在阿尔卑斯山脉的东南端，特里格拉夫山海拔高达9396英尺，是斯洛文尼亚的最高峰。在这个将徒步和登山视为自身传统组成部分的国家，登上这座国家象征性的山峰是一项成人礼般的历练。图片中的特里格拉夫山地高耸于波克卢卡广袤的云杉林之上；波克卢卡是一片横跨朱利安阿尔卑斯山脉这一地区的高原。斯洛文尼亚超过一半的国土被森林覆盖。\n特里格拉夫国家公园的这一地区深受越野滑雪爱好者和冬季两项运动员欢迎，也是前往特里格拉夫山开展高山徒步的出发基地。在今天的图片中，寒冷清晨的阳光照在特里格拉夫山地的群峰上，为山峰披上一层山辉。这种泛粉红色的光辉会在日出和日落时照亮山顶，在较冷的月份尤为明显。\n山辉并不是特里格拉夫山地自己会发粉光。太阳贴着地平线时，光要斜穿过更厚的大气，蓝紫短波一路被空气分子和尘埃散走，剩下偏红的长波更容易打到高处。低处还留在地球影子里，峰顶先接住这束红光，雪面和浅色石灰岩又把它反射回来，颜色便显得更浓。看着像给山头单独开了灯，其实只是同一束晨光被筛过一遍；云杉林仍处在阴影中，树冠上的霜也主要反射天光，所以不跟着变红。",
+      "copyright": "© 24K-Production/Alamy",
+      "source_page_url": "https://bing.ee123.net/img/?date=20261216&size=1920x1080&imgtype=jpg&type=json",
+      "source_image_url": "https://cn.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_1920x1080.jpg",
+      "fetched_url": "https://cn.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_1920x1080.jpg",
       "mime": "image/jpeg",
-      "local_url": "/images/daily/bing-2026-12-15-2cc6db504548.jpg",
-      "image_path": "/images/daily/bing-2026-12-15-2cc6db504548.jpg",
-      "bytes": 339339,
-      "sha256": "2cc6db5045482dc67bea38dc53f73b5b60a9f030beb110c9ba824a402a5e5efe"
+      "local_url": "/images/daily/bing-2026-12-16-379112814fa3.jpg",
+      "image_path": "/images/daily/bing-2026-12-16-379112814fa3.jpg",
+      "bytes": 337478,
+      "sha256": "379112814fa32ea92b75d2197144b69a0f092ae44261f525fd7b65733a9a6dc0"
     },
     "apod": {
       "date": "2026-09-29",
@@ -37,19 +37,19 @@
       "sha256": "5b2ab38fe6757cb9e8423fddb427e4ce6f8e40aeeef131a29f5aea87131579e9"
     },
     "wikipedia": {
-      "date": "2026-12-15",
-      "title": "Puffin (Fratercula arctica) with lesser sand eels (Ammodytes tobianus)",
-      "description": "Puffin ( Fratercula arctica grabae ) on the cliff above The Wick (Y Wig) on Skomer Island, Pembrokeshire, Wales. Approaching its burrow with a mouth full of lesser sand eels ( Ammodytes tobianus )",
-      "copyright": "Charles J. Sharp · Own work , from Sharp Photography, sharpphotography.co.uk · CC BY-SA 4.0",
-      "article_url": "https://commons.wikimedia.org/wiki/File:Puffin_(Fratercula_arctica)_with_lesser_sand_eels_(Ammodytes_tobianus).jpg",
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Puffin_(Fratercula_arctica)_with_lesser_sand_eels_(Ammodytes_tobianus).jpg",
-      "source_image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Puffin_%28Fratercula_arctica%29_with_lesser_sand_eels_%28Ammodytes_tobianus%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "fetched_url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Puffin_%28Fratercula_arctica%29_with_lesser_sand_eels_%28Ammodytes_tobianus%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "date": "2026-12-16",
+      "title": "Jane Austen, from A Memoir of Jane Austen (1870)",
+      "description": "Portrait of Jane Austen, from the memoir by J. E. Austen-Leigh (1798-1874). All other portraits of Austen are generally based on this, which is itself based on a sketch by Cassandra Austen",
+      "copyright": "From a watercolour by James Andrews of Maidenhead based on an unfinished work by Cassandra Austen. Engraving by William Home Lizars. · A Memoir of Jane Austen by her nephew J. E. Austen-Leigh, Vicar of Bray, Berks. London: Richard Bentley, New Burlington Street, Publisher in Ordinary to her Majesty, 1870 · Public domain",
+      "article_url": "https://commons.wikimedia.org/wiki/File:Jane_Austen,_from_A_Memoir_of_Jane_Austen_(1870).jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Jane_Austen,_from_A_Memoir_of_Jane_Austen_(1870).jpg",
+      "source_image_url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Jane_Austen%2C_from_A_Memoir_of_Jane_Austen_%281870%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "fetched_url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Jane_Austen%2C_from_A_Memoir_of_Jane_Austen_%281870%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "mime": "image/jpeg",
-      "local_url": "/images/daily/wikipedia-2026-12-15-e87fff461037.jpg",
-      "image_path": "/images/daily/wikipedia-2026-12-15-e87fff461037.jpg",
-      "bytes": 15231042,
-      "sha256": "e87fff4610371cbdead98c18c4a25ff895a24147003e44cbf5dba39c60e8c9e6"
+      "local_url": "/images/daily/wikipedia-2026-12-16-49396edda1f8.jpg",
+      "image_path": "/images/daily/wikipedia-2026-12-16-49396edda1f8.jpg",
+      "bytes": 13859408,
+      "sha256": "49396edda1f8c42fc3efded2467caf92d19bc5037d13e06bfef15fc5ab872c65"
     }
   }
 }
