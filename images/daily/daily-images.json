@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:03:54+00:00",
+  "updated_at": "2026-12-15T07:43:27+00:00",
   "providers": {
     "bing": {
-      "date": "2026-12-13",
-      "title": "夕阳下的冰岛马 ",
-      "headline": "夕阳下的冰岛马 ",
-      "subtitle": "身形虽小，强健坚韧",
-      "description": "冬天来临，这些冰岛马凭借短小却有力的步伐从容应对寒意。厚实的被毛和紧凑的体型，让它们在故乡经受住了数百年的强风与暴风雪。它们步履稳健，能穿越险峻地形：既能涉过冰川河流，也能驮着骑手走过冰岛的熔岩原和高地山谷。\n冰岛马是世界上血统最纯正的马种之一，已经与其他马种隔绝了1000多年。它们乘着维京人的船只来到冰岛，帮助定居者在这片蛮荒之地生存，并在北欧神话中受到崇敬。为保护这一马种，离开冰岛的马永远不得返回。不过，仍有许多冰岛马走出国门。它们性情温顺、聪明伶俐，因而深受骑手欢迎；从格陵兰岛、阿拉斯加，到气候较暖的澳大利亚和夏威夷，世界各地都有它们的身影。\n冰岛马还有个容易被忽略的本事：会多跑一种步态。普通马大多只会走、快步和奔跑，它们却常会额外的四拍步，叫 tölt。这和长期隔离后的选育有关，也和岛内崎岖地面很合拍。四蹄依次落地，身体起伏小，骑手坐着更稳，速度又能接近快步。看着像在省力地颠，其实背后有遗传基础，与一种 DMRT3 基因变异相关。这种步态在幼驹身上就能出现，不必靠骑手慢慢教出来。",
-      "copyright": "© Jude Limage/Getty Images",
-      "source_page_url": "https://bing.ee123.net/img/?date=20261213&size=1920x1080&imgtype=jpg&type=json",
-      "source_image_url": "https://cn.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_1920x1080.jpg",
-      "fetched_url": "https://cn.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_1920x1080.jpg",
+      "date": "2026-12-15",
+      "title": "圣诞集市，拉芬纳峡谷，黑森林，德国 ",
+      "headline": "圣诞集市，拉芬纳峡谷，黑森林，德国 ",
+      "subtitle": "黑森林中的璀璨灯火",
+      "description": "其他圣诞集市多设在商店和教堂环绕的城镇广场，而今天图片中的集市则坐落在德国西南部巴登-符腾堡州拉芬纳峡谷陡峭而林木葱郁的山坡间。这个小集市依偎在黑森林腹地一座高耸的铁路高架桥拱券下，商贩在此售卖木制玩具、布谷鸟钟和其他当地手工艺品。美食爱好者可以循着香气来到摆满黑森林特色美食的摊位，品尝暖心美食，再喝上一杯热红酒、热巧克力或苹果酒。夜幕降临后，拉芬纳桥的拱券亮起不同颜色的灯光，为这片节日景象增添光彩；火车尚未隆隆驶过头顶，汽笛声便已沿峡谷回荡，宣告它的到来。\n拉芬纳桥的回声，和拱券本身也有关系。砖石砌出的弧面会把声波往凹侧收拢，峡谷再把一部分声音弹回来，所以汽笛听起来拖得更长。看着像灯光把桥变热闹了，其实砖缝和拱腹也在帮声音拐弯。列车经过时，车轮与钢轨的撞击声同样会钻进这些拱券里。",
+      "copyright": "© Arnulf Hettrich/Getty Images",
+      "source_page_url": "https://bing.ee123.net/img/?date=20261215&size=1920x1080&imgtype=jpg&type=json",
+      "source_image_url": "https://cn.bing.com/th?id=OHR.BlackForest_ZH-CN0985743298_1920x1080.jpg",
+      "fetched_url": "https://cn.bing.com/th?id=OHR.BlackForest_ZH-CN0985743298_1920x1080.jpg",
       "mime": "image/jpeg",
-      "local_url": "/images/daily/bing-2026-12-13-1525581a496e.jpg",
-      "image_path": "/images/daily/bing-2026-12-13-1525581a496e.jpg",
-      "bytes": 334079,
-      "sha256": "1525581a496e5f29b1e580353754393a03eb437442646692762e5bb62be834fb"
+      "local_url": "/images/daily/bing-2026-12-15-2cc6db504548.jpg",
+      "image_path": "/images/daily/bing-2026-12-15-2cc6db504548.jpg",
+      "bytes": 339339,
+      "sha256": "2cc6db5045482dc67bea38dc53f73b5b60a9f030beb110c9ba824a402a5e5efe"
     },
     "apod": {
       "date": "2026-09-29",
@@ -37,19 +37,19 @@
       "sha256": "5b2ab38fe6757cb9e8423fddb427e4ce6f8e40aeeef131a29f5aea87131579e9"
     },
     "wikipedia": {
-      "date": "2026-12-13",
-      "title": "Dorcus parallelipipedus female",
-      "description": "Studio stack of a found dead D. parallelipipedus . The beetle was found it in spring 2015 and was preserved in the fridge. Studio focus stack : 83 pictures taken with 7dmk2 + Tokina rmc 28mm.",
-      "copyright": "Sebastián J.L · Own work · CC BY-SA 4.0",
-      "article_url": "https://commons.wikimedia.org/wiki/File:Dorcus_parallelipipedus_female.jpg",
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Dorcus_parallelipipedus_female.jpg",
-      "source_image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Dorcus_parallelipipedus_female.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "fetched_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Dorcus_parallelipipedus_female.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "date": "2026-12-15",
+      "title": "Puffin (Fratercula arctica) with lesser sand eels (Ammodytes tobianus)",
+      "description": "Puffin ( Fratercula arctica grabae ) on the cliff above The Wick (Y Wig) on Skomer Island, Pembrokeshire, Wales. Approaching its burrow with a mouth full of lesser sand eels ( Ammodytes tobianus )",
+      "copyright": "Charles J. Sharp · Own work , from Sharp Photography, sharpphotography.co.uk · CC BY-SA 4.0",
+      "article_url": "https://commons.wikimedia.org/wiki/File:Puffin_(Fratercula_arctica)_with_lesser_sand_eels_(Ammodytes_tobianus).jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Puffin_(Fratercula_arctica)_with_lesser_sand_eels_(Ammodytes_tobianus).jpg",
+      "source_image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Puffin_%28Fratercula_arctica%29_with_lesser_sand_eels_%28Ammodytes_tobianus%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "fetched_url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Puffin_%28Fratercula_arctica%29_with_lesser_sand_eels_%28Ammodytes_tobianus%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "mime": "image/jpeg",
-      "local_url": "/images/daily/wikipedia-2026-12-13-6f724143fa76.jpg",
-      "image_path": "/images/daily/wikipedia-2026-12-13-6f724143fa76.jpg",
-      "bytes": 4984361,
-      "sha256": "6f724143fa76f5bc27847319a9be8a3cddcb94e89224dd1afd48f0599b833c8e"
+      "local_url": "/images/daily/wikipedia-2026-12-15-e87fff461037.jpg",
+      "image_path": "/images/daily/wikipedia-2026-12-15-e87fff461037.jpg",
+      "bytes": 15231042,
+      "sha256": "e87fff4610371cbdead98c18c4a25ff895a24147003e44cbf5dba39c60e8c9e6"
     }
   }
 }
