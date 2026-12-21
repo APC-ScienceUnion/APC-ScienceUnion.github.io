@@ -1,0 +1,52 @@
+extends includes/layout.pug
+
+block page_head
+  style.
+    .flower-intro {display:grid;grid-template-columns:32% 1fr;align-items:center;gap:5%}
+    .flower-calendar img {display:block;width:100%;height:auto;box-shadow:var(--card-box-shadow)}
+    .flower-calendar h2 {margin:0 0 12px;line-height:1.4}
+    .flower-calendar p {margin:12px 0}
+    .flower-actions {display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+    .flower-actions .flower-download {background:var(--btn-bg);color:var(--btn-color);padding:7px 18px;border-radius:8px}
+    .flower-actions a:hover {text-decoration:underline}
+    .flower-samples {margin-top:32px;border-top:1px solid var(--hr-border);padding-top:24px}
+    .flower-samples input {position:absolute;opacity:0;width:1px;height:1px}
+    .flower-samples label {display:inline-block;cursor:pointer;margin:0 8px 12px 0;padding:6px 14px;border-radius:7px;background:var(--card-bg)}
+    .flower-samples input:checked + label {background:var(--btn-bg);color:var(--btn-color)}
+    .flower-samples input:focus-visible + label {outline:2px solid var(--font-color);outline-offset:2px}
+    .flower-spread {display:none;grid-template-columns:1fr 1fr;gap:12px}
+    #week1:checked ~ .spread1,#week14:checked ~ .spread14,#week27:checked ~ .spread27,#week40:checked ~ .spread40 {display:grid}
+    @media(max-width:650px){
+      .flower-intro,.flower-spread {grid-template-columns:1fr;gap:18px}
+      .flower-intro img {width:48%;margin:auto}
+      .flower-samples label {padding:6px 10px}
+    }
+
+block content
+  #page.flower-calendar
+    - const pdf = 'https://img.apc-science.cn/downloads/snow-blooms-2027.pdf'
+    - const preview = n => '/link/flowers/previews/sample-' + String(n).padStart(3,'0') + '.png'
+    .flower-intro
+      img.no-lightbox(src=preview(1) alt='《雪落花开》周历封面')
+      div
+        h2 《雪落花开》2027 周历
+        p 天狼王沿着沈阳的街道，拍下了花坛里的五彩苏、路边的巧玲花和马蔺。翻开《花与行道树》的这本周历，每周都能认识一种植物。
+        p 从 2026 年 12 月 28 日到 2028 年 1 月 2 日，共 53 周。每周两页，一页看实景照片和日期，另一页查中文名、拉丁学名、科属、农历和节气，留白处可以记下自己的观察。
+        p PDF · 110 页 · 43.3 MiB
+        .flower-actions
+          a.flower-download(href=pdf + '?download=1' download='《雪落花开》2027周历.pdf')
+            i.fas.fa-download(aria-hidden='true')
+            |  下载周历
+          a(href=pdf target='_blank' rel='noopener') 在线阅读完整版 ↗
+    section.flower-samples(aria-label='周历内页预览')
+      h2 内页预览
+      - const samples = [[1,'五彩苏'],[14,'巧玲花'],[27,'肾形草'],[40,'马蔺']]
+      each sample in samples
+        input(type='radio' id='week'+sample[0] name='sample' checked=sample[0]===1)
+        label(for='week'+sample[0])= sample[1]
+      each sample in samples
+        .flower-spread(class='spread'+sample[0])
+          each side, i in ['实景与日期','植物名与农历']
+            - const src = preview(sample[0]*2+2+i)
+            a(href=src target='_blank' rel='noopener')
+              img.no-lightbox(src=src loading='lazy' alt='第'+sample[0]+'周 · '+sample[1]+side)

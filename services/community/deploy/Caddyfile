@@ -58,6 +58,12 @@ img.apc-science.cn {
         }
     }
     root * /srv/apc-media
+    handle /downloads/snow-blooms-2027.pdf {
+        @save query download=1
+        header @save Content-Disposition "attachment; filename=snow-blooms-2027.pdf; filename*=UTF-8''%E3%80%8A%E9%9B%AA%E8%90%BD%E8%8A%B1%E5%BC%80%E3%80%8B2027%E5%91%A8%E5%8E%86.pdf"
+        header X-Content-Type-Options nosniff
+        file_server
+    }
     @images path_regexp images \.(?i:png|jpe?g|gif|webp|avif|svg|ico|bmp|tiff?)$
     handle @images {
         header {
