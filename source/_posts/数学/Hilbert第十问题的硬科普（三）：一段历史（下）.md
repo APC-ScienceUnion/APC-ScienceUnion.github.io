@@ -5,6 +5,7 @@ tags: ['数学', '数论', '希尔伯特第十问题']
 categories: '数学'
 cover: '/images/Hilbert%E7%AC%AC%E5%8D%81%E9%97%AE%E9%A2%98%E7%9A%84%E7%A1%AC%E7%A7%91%E6%99%AE%EF%BC%88%E4%B8%89%EF%BC%89%EF%BC%9A%E4%B8%80%E6%AE%B5%E5%8E%86%E5%8F%B2%EF%BC%88%E4%B8%8B%EF%BC%89/fig-001-d4db078819.png'
 copyright_author: 'silverxz'
+katex: true
 ---
 
 > 作者：silverxz
@@ -26,17 +27,17 @@ copyright_author: 'silverxz'
 
 &emsp;&emsp;这一部分的内容还并不复杂，即便是只关心历史的读者也可以尝试理解什么是丢番图集。所以我们在历史中插入一小段数学，读者亦可跳过：
 
-&emsp;&emsp;还记得丢番图方程是整系数多变量多项式方程，我们将丢番图方程记作 <img src="/images/Hilbert%E7%AC%AC%E5%8D%81%E9%97%AE%E9%A2%98%E7%9A%84%E7%A1%AC%E7%A7%91%E6%99%AE%EF%BC%88%E4%B8%89%EF%BC%89%EF%BC%9A%E4%B8%80%E6%AE%B5%E5%8E%86%E5%8F%B2%EF%BC%88%E4%B8%8B%EF%BC%89/fig-002-09633b24f4.png" alt="" /> 的形式，其中 <img src="/images/Hilbert%E7%AC%AC%E5%8D%81%E9%97%AE%E9%A2%98%E7%9A%84%E7%A1%AC%E7%A7%91%E6%99%AE%EF%BC%88%E4%B8%89%EF%BC%89%EF%BC%9A%E4%B8%80%E6%AE%B5%E5%8E%86%E5%8F%B2%EF%BC%88%E4%B8%8B%EF%BC%89/fig-003-e6edff0636.png" alt="" /> 是这个方程的变量。按理来说它们的取值是整数，不过经过一些技术处理可以让它们等价为取自然数值，这里暂略去。
+&emsp;&emsp;还记得丢番图方程是整系数多变量多项式方程，我们将丢番图方程记作$D(x_1, \dots, x_n) = 0$的形式，其中$x_1, \dots, x_n$是这个方程的变量。按理来说它们的取值是整数，不过经过一些技术处理可以让它们等价为取自然数值，这里暂略去。
 
-&emsp;&emsp;所谓丢番图集，是指一个 n 元自然数序对构成的集合 <img src="/images/Hilbert%E7%AC%AC%E5%8D%81%E9%97%AE%E9%A2%98%E7%9A%84%E7%A1%AC%E7%A7%91%E6%99%AE%EF%BC%88%E4%B8%89%EF%BC%89%EF%BC%9A%E4%B8%80%E6%AE%B5%E5%8E%86%E5%8F%B2%EF%BC%88%E4%B8%8B%EF%BC%89/fig-004-acfeae4e28.png" alt="" />。它需要满足：存在一个丢番图方程 <img src="/images/Hilbert%E7%AC%AC%E5%8D%81%E9%97%AE%E9%A2%98%E7%9A%84%E7%A1%AC%E7%A7%91%E6%99%AE%EF%BC%88%E4%B8%89%EF%BC%89%EF%BC%9A%E4%B8%80%E6%AE%B5%E5%8E%86%E5%8F%B2%EF%BC%88%E4%B8%8B%EF%BC%89/fig-005-9569450a05.png" alt="" />，使 <img src="/images/Hilbert%E7%AC%AC%E5%8D%81%E9%97%AE%E9%A2%98%E7%9A%84%E7%A1%AC%E7%A7%91%E6%99%AE%EF%BC%88%E4%B8%89%EF%BC%89%EF%BC%9A%E4%B8%80%E6%AE%B5%E5%8E%86%E5%8F%B2%EF%BC%88%E4%B8%8B%EF%BC%89/fig-006-227371264f.png" alt="" /> 有解。
+&emsp;&emsp;所谓丢番图集，是指一个 n 元自然数序对构成的集合$S \subset \mathbb{N}^n$。它需要满足：存在一个丢番图方程$D(x_1, \dots, x_n, y_1, \dots, y_m) = 0$，使$(a_1, \dots, a_n) \in S \Leftrightarrow D(a_1, \dots, a_n, y_1, \dots, y_m) = 0$有解。
 
-&emsp;&emsp;稍微解释一下。首先这里的顺序，丢番图方程 D 是选好了就不能变的，对于每个 <img src="/images/Hilbert%E7%AC%AC%E5%8D%81%E9%97%AE%E9%A2%98%E7%9A%84%E7%A1%AC%E7%A7%91%E6%99%AE%EF%BC%88%E4%B8%89%EF%BC%89%EF%BC%9A%E4%B8%80%E6%AE%B5%E5%8E%86%E5%8F%B2%EF%BC%88%E4%B8%8B%EF%BC%89/fig-007-732e6989f5.png" alt="" /> 都只能用相同的 D。而 <img src="/images/Hilbert%E7%AC%AC%E5%8D%81%E9%97%AE%E9%A2%98%E7%9A%84%E7%A1%AC%E7%A7%91%E6%99%AE%EF%BC%88%E4%B8%89%EF%BC%89%EF%BC%9A%E4%B8%80%E6%AE%B5%E5%8E%86%E5%8F%B2%EF%BC%88%E4%B8%8B%EF%BC%89/fig-008-f65207bb33.png" alt="" /> 是把变元 <img src="/images/Hilbert%E7%AC%AC%E5%8D%81%E9%97%AE%E9%A2%98%E7%9A%84%E7%A1%AC%E7%A7%91%E6%99%AE%EF%BC%88%E4%B8%89%EF%BC%89%EF%BC%9A%E4%B8%80%E6%AE%B5%E5%8E%86%E5%8F%B2%EF%BC%88%E4%B8%8B%EF%BC%89/fig-003-e6edff0636.png" alt="" /> 替换为常量 <img src="/images/Hilbert%E7%AC%AC%E5%8D%81%E9%97%AE%E9%A2%98%E7%9A%84%E7%A1%AC%E7%A7%91%E6%99%AE%EF%BC%88%E4%B8%89%EF%BC%89%EF%BC%9A%E4%B8%80%E6%AE%B5%E5%8E%86%E5%8F%B2%EF%BC%88%E4%B8%8B%EF%BC%89/fig-009-7ef7239436.png" alt="" /> 之后得到的 m 元丢番图方程。
+&emsp;&emsp;稍微解释一下。首先这里的顺序，丢番图方程 D 是选好了就不能变的，对于每个$(a_1, \dots, a_n)$都只能用相同的 D。而$D(a_1, \dots, a_n, y_1, \dots, y_m)$是把变元$x_1, \dots, x_n$替换为常量$a_1, \dots, a_n$之后得到的 m 元丢番图方程。
 
 &emsp;&emsp;乍一看好像不知道在干什么。这里的关键在于，D 是自然数集的子集，于是我们可以使用可计算理论中的工具来研究它。
 
 &emsp;&emsp;我们回忆一下什么样的自然数集的子集 S 叫做**可判定的**（或者也叫可计算的、递归的）：当且仅当存在一个图灵机 M，给定自然数 a，M 可以在有限时间内判断 a 是否属于 S。
 
-&emsp;&emsp;如果Hilbert第十问题可解，我们就可以得到一个“判断一切丢番图方程是否有解”的图灵机 M′。这样，对于丢番图集 S，我们只要询问 M′ 这个图灵机如下的问题：丢番图方程 <img src="/images/Hilbert%E7%AC%AC%E5%8D%81%E9%97%AE%E9%A2%98%E7%9A%84%E7%A1%AC%E7%A7%91%E6%99%AE%EF%BC%88%E4%B8%89%EF%BC%89%EF%BC%9A%E4%B8%80%E6%AE%B5%E5%8E%86%E5%8F%B2%EF%BC%88%E4%B8%8B%EF%BC%89/fig-008-f65207bb33.png" alt="" /> 是否有解？这样就可以判断 <img src="/images/Hilbert%E7%AC%AC%E5%8D%81%E9%97%AE%E9%A2%98%E7%9A%84%E7%A1%AC%E7%A7%91%E6%99%AE%EF%BC%88%E4%B8%89%EF%BC%89%EF%BC%9A%E4%B8%80%E6%AE%B5%E5%8E%86%E5%8F%B2%EF%BC%88%E4%B8%8B%EF%BC%89/fig-007-732e6989f5.png" alt="" /> 是否属于 S，从而所有丢番图集 S 都是可判定的。
+&emsp;&emsp;如果Hilbert第十问题可解，我们就可以得到一个“判断一切丢番图方程是否有解”的图灵机 M′。这样，对于丢番图集 S，我们只要询问 M′ 这个图灵机如下的问题：丢番图方程$D(a_1, \dots, a_n, y_1, \dots, y_m)$是否有解？这样就可以判断$(a_1, \dots, a_n)$是否属于 S，从而所有丢番图集 S 都是可判定的。
 
 &emsp;&emsp;反过来说，它的逆否命题就是：如果我们能找到一个丢番图集 S 不可判定，那么也就不存在这样的 M′，即Hilbert第十问题不可解。而研究集合是否可判定的问题是可计算理论相对熟悉的问题，也就有更丰富的入手点和工具。这就是为什么说丢番图集很重要（当然，这也是事后诸葛亮）。
 
@@ -50,19 +51,23 @@ copyright_author: 'silverxz'
 
 &emsp;&emsp;这个猜想很简洁漂亮，但它的证明很困难。Davis论文中取得的成果看起来离成功只有一步之遥。为了理解这一点，我们再插入一段数学。
 
-&emsp;&emsp;我们的目标是证明丢番图集与递归可枚举集等价。递归可枚举是可计算理论中的一个概念，它和我们刚才介绍过的“递归集”（可判定集）的概念非常相似。递归集 S 要求存在一个图灵机 M，使对于给定的 <img src="/images/Hilbert%E7%AC%AC%E5%8D%81%E9%97%AE%E9%A2%98%E7%9A%84%E7%A1%AC%E7%A7%91%E6%99%AE%EF%BC%88%E4%B8%89%EF%BC%89%EF%BC%9A%E4%B8%80%E6%AE%B5%E5%8E%86%E5%8F%B2%EF%BC%88%E4%B8%8B%EF%BC%89/fig-010-67285d74ea.png" alt="" />，可以用 M 在有限时间内判断 <img src="/images/Hilbert%E7%AC%AC%E5%8D%81%E9%97%AE%E9%A2%98%E7%9A%84%E7%A1%AC%E7%A7%91%E6%99%AE%EF%BC%88%E4%B8%89%EF%BC%89%EF%BC%9A%E4%B8%80%E6%AE%B5%E5%8E%86%E5%8F%B2%EF%BC%88%E4%B8%8B%EF%BC%89/fig-011-2819958103.png" alt="" /> 是否成立。即，<img src="/images/Hilbert%E7%AC%AC%E5%8D%81%E9%97%AE%E9%A2%98%E7%9A%84%E7%A1%AC%E7%A7%91%E6%99%AE%EF%BC%88%E4%B8%89%EF%BC%89%EF%BC%9A%E4%B8%80%E6%AE%B5%E5%8E%86%E5%8F%B2%EF%BC%88%E4%B8%8B%EF%BC%89/fig-011-2819958103.png" alt="" /> 时 M 要给出肯定的回答，否则给出否定的回答。而递归可枚举集 S′ 则只需要“满足一半”：当 <img src="/images/Hilbert%E7%AC%AC%E5%8D%81%E9%97%AE%E9%A2%98%E7%9A%84%E7%A1%AC%E7%A7%91%E6%99%AE%EF%BC%88%E4%B8%89%EF%BC%89%EF%BC%9A%E4%B8%80%E6%AE%B5%E5%8E%86%E5%8F%B2%EF%BC%88%E4%B8%8B%EF%BC%89/fig-012-a0fa34cd29.png" alt="" /> 时，M 必须正确回答 a 确实属于S′；但当 <img src="/images/Hilbert%E7%AC%AC%E5%8D%81%E9%97%AE%E9%A2%98%E7%9A%84%E7%A1%AC%E7%A7%91%E6%99%AE%EF%BC%88%E4%B8%89%EF%BC%89%EF%BC%9A%E4%B8%80%E6%AE%B5%E5%8E%86%E5%8F%B2%EF%BC%88%E4%B8%8B%EF%BC%89/fig-013-2f9d989127.png" alt="" /> 时，M 虽然不能答错，但允许“不停机”，即可以一直运行下去、不给出答案。因此，过去人们也使用<strong>“半判定”(semidecidable)</strong>来描述递归可枚举的概念。
+&emsp;&emsp;我们的目标是证明丢番图集与递归可枚举集等价。递归可枚举是可计算理论中的一个概念，它和我们刚才介绍过的“递归集”（可判定集）的概念非常相似。递归集 S 要求存在一个图灵机 M，使对于给定的$a \in \mathbb{N}$，可以用 M 在有限时间内判断$a \in S$是否成立。即，$a \in S$时 M 要给出肯定的回答，否则给出否定的回答。而递归可枚举集 S′ 则只需要“满足一半”：当$a \in S'$时，M 必须正确回答 a 确实属于S′；但当$a \notin S'$时，M 虽然不能答错，但允许“不停机”，即可以一直运行下去、不给出答案。因此，过去人们也使用<strong>“半判定”(semidecidable)</strong>来描述递归可枚举的概念。
 
-&emsp;&emsp;根据这种定义，丢番图集一定是递归可枚举集。因为，对于丢番图集 S，我们只需要让图灵机 M 不断枚举 <img src="/images/Hilbert%E7%AC%AC%E5%8D%81%E9%97%AE%E9%A2%98%E7%9A%84%E7%A1%AC%E7%A7%91%E6%99%AE%EF%BC%88%E4%B8%89%EF%BC%89%EF%BC%9A%E4%B8%80%E6%AE%B5%E5%8E%86%E5%8F%B2%EF%BC%88%E4%B8%8B%EF%BC%89/fig-014-3ed4bff427.png" alt="" />，判断 <img src="/images/Hilbert%E7%AC%AC%E5%8D%81%E9%97%AE%E9%A2%98%E7%9A%84%E7%A1%AC%E7%A7%91%E6%99%AE%EF%BC%88%E4%B8%89%EF%BC%89%EF%BC%9A%E4%B8%80%E6%AE%B5%E5%8E%86%E5%8F%B2%EF%BC%88%E4%B8%8B%EF%BC%89/fig-015-01e7bfa03d.png" alt="" /> 是不是 <img src="/images/Hilbert%E7%AC%AC%E5%8D%81%E9%97%AE%E9%A2%98%E7%9A%84%E7%A1%AC%E7%A7%91%E6%99%AE%EF%BC%88%E4%B8%89%EF%BC%89%EF%BC%9A%E4%B8%80%E6%AE%B5%E5%8E%86%E5%8F%B2%EF%BC%88%E4%B8%8B%EF%BC%89/fig-008-f65207bb33.png" alt="" /> 的解。假如 <img src="/images/Hilbert%E7%AC%AC%E5%8D%81%E9%97%AE%E9%A2%98%E7%9A%84%E7%A1%AC%E7%A7%91%E6%99%AE%EF%BC%88%E4%B8%89%EF%BC%89%EF%BC%9A%E4%B8%80%E6%AE%B5%E5%8E%86%E5%8F%B2%EF%BC%88%E4%B8%8B%EF%BC%89/fig-016-6c90f2d5c7.png" alt="" />，那么一定有这么一组解，总有一天会被枚举到；如果不存在这样的解，那么图灵机 M 就会一直枚举，停不下来。从而 S 是一个递归可枚举集。（这里有一个之前没提的细节：<img src="/images/Hilbert%E7%AC%AC%E5%8D%81%E9%97%AE%E9%A2%98%E7%9A%84%E7%A1%AC%E7%A7%91%E6%99%AE%EF%BC%88%E4%B8%89%EF%BC%89%EF%BC%9A%E4%B8%80%E6%AE%B5%E5%8E%86%E5%8F%B2%EF%BC%88%E4%B8%8B%EF%BC%89/fig-007-732e6989f5.png" alt="" />  虽然是 <img src="/images/Hilbert%E7%AC%AC%E5%8D%81%E9%97%AE%E9%A2%98%E7%9A%84%E7%A1%AC%E7%A7%91%E6%99%AE%EF%BC%88%E4%B8%89%EF%BC%89%EF%BC%9A%E4%B8%80%E6%AE%B5%E5%8E%86%E5%8F%B2%EF%BC%88%E4%B8%8B%EF%BC%89/fig-017-713e769dc6.png" alt="" /> 中的 n 元组，但可以被编码为 <img src="/images/Hilbert%E7%AC%AC%E5%8D%81%E9%97%AE%E9%A2%98%E7%9A%84%E7%A1%AC%E7%A7%91%E6%99%AE%EF%BC%88%E4%B8%89%EF%BC%89%EF%BC%9A%E4%B8%80%E6%AE%B5%E5%8E%86%E5%8F%B2%EF%BC%88%E4%B8%8B%EF%BC%89/fig-017-713e769dc6.png" alt="" /> 中的元素，所以可以视 S 为 <img src="/images/Hilbert%E7%AC%AC%E5%8D%81%E9%97%AE%E9%A2%98%E7%9A%84%E7%A1%AC%E7%A7%91%E6%99%AE%EF%BC%88%E4%B8%89%EF%BC%89%EF%BC%9A%E4%B8%80%E6%AE%B5%E5%8E%86%E5%8F%B2%EF%BC%88%E4%B8%8B%EF%BC%89/fig-017-713e769dc6.png" alt="" /> 的子集。这是小小的技术细节，这里暂时不用关心。）
+&emsp;&emsp;根据这种定义，丢番图集一定是递归可枚举集。因为，对于丢番图集 S，我们只需要让图灵机 M 不断枚举$y_1, \dots, y_m$，判断$a_1, \dots, a_n, y_1, \dots, y_m$是不是$D(a_1, \dots, a_n, y_1, \dots, y_m)$的解。假如$(a_1, \dots, a_n) \in S$，那么一定有这么一组解，总有一天会被枚举到；如果不存在这样的解，那么图灵机 M 就会一直枚举，停不下来。从而 S 是一个递归可枚举集。（这里有一个之前没提的细节：$(a_1, \dots, a_n)$虽然是$\mathbb{N}$中的 n 元组，但可以被编码为$\mathbb{N}$中的元素，所以可以视 S 为$\mathbb{N}$的子集。这是小小的技术细节，这里暂时不用关心。）
 
 &emsp;&emsp;因此，证明真正困难的地方在于，如何证明所有递归可枚举集都是丢番图集。我们先把（一元）丢番图集的定义形式化地写出来：
 
-<img src="/images/Hilbert%E7%AC%AC%E5%8D%81%E9%97%AE%E9%A2%98%E7%9A%84%E7%A1%AC%E7%A7%91%E6%99%AE%EF%BC%88%E4%B8%89%EF%BC%89%EF%BC%9A%E4%B8%80%E6%AE%B5%E5%8E%86%E5%8F%B2%EF%BC%88%E4%B8%8B%EF%BC%89/fig-018-aa822e88de.png" alt="" />
+$$
+S = \{a \mid \exists x_1 \exists x_2 \dots \exists x_m D(a, x_1, \dots, x_m) = 0\}
+$$
 
 &emsp;&emsp;如果我们能证明，递归可枚举集也能写成这样的形式，那就大功告成了。Davis没有做到这一点，而是证明了一个相似的形式。他证明，如果 S 是递归可枚举集，那么:
 
-<img src="/images/Hilbert%E7%AC%AC%E5%8D%81%E9%97%AE%E9%A2%98%E7%9A%84%E7%A1%AC%E7%A7%91%E6%99%AE%EF%BC%88%E4%B8%89%EF%BC%89%EF%BC%9A%E4%B8%80%E6%AE%B5%E5%8E%86%E5%8F%B2%EF%BC%88%E4%B8%8B%EF%BC%89/fig-019-f0493271ff.png" alt="" />
+$$
+S = \{a \mid \exists z \forall y \leq z \exists x_1, \dots, x_m D(a, x_1, \dots, x_m, y, z) = 0\}
+$$
 
-&emsp;&emsp;可以看出，这里多了一个有界全称量词，即 <img src="/images/Hilbert%E7%AC%AC%E5%8D%81%E9%97%AE%E9%A2%98%E7%9A%84%E7%A1%AC%E7%A7%91%E6%99%AE%EF%BC%88%E4%B8%89%EF%BC%89%EF%BC%9A%E4%B8%80%E6%AE%B5%E5%8E%86%E5%8F%B2%EF%BC%88%E4%B8%8B%EF%BC%89/fig-020-68aacb677c.png" alt="" />。如果换成 <img src="/images/Hilbert%E7%AC%AC%E5%8D%81%E9%97%AE%E9%A2%98%E7%9A%84%E7%A1%AC%E7%A7%91%E6%99%AE%EF%BC%88%E4%B8%89%EF%BC%89%EF%BC%9A%E4%B8%80%E6%AE%B5%E5%8E%86%E5%8F%B2%EF%BC%88%E4%B8%8B%EF%BC%89/fig-021-7f59a2ced8.png" alt="" />，那就和上面的形式一样了。递归可枚举集的这种表示形式也就称为**Davis正规形式**(Davis normal form)。
+&emsp;&emsp;可以看出，这里多了一个有界全称量词，即$\forall y \leq z$。如果换成$\exists y$，那就和上面的形式一样了。递归可枚举集的这种表示形式也就称为**Davis正规形式**(Davis normal form)。
 
 &emsp;&emsp;看似Davis距离解决这个问题只有一步之遥，只差一个字符而已。然而咫尺天涯，往后几十年，人们都在为去掉这个有界全称量词而努力。
 
@@ -74,7 +79,7 @@ copyright_author: 'silverxz'
 
 &emsp;&emsp;话归正题，Tarski猜想丢番图方程不具备表达指数函数的能力，并让他的学生Julia Robinson尝试对此进行证明。Robinson是一位命途多舛的女性，自幼丧母，体弱多病，18岁时父亲由于经济困难自杀。但艰难的命运掩盖不了Robinson的数学才华，这位女数学家就是这个故事的第二位主人公。
 
-&emsp;&emsp;即便是大数学家，也不意味着他的猜想都是对的——我们已经看到了Hilbert纲领全面失败的例子。事实上，Tarski的这个猜想也是错的，因此Robinson自然证不出来。她尝试无果，于是转而考虑：丢番图方程会不会其实具备表示指数的能力？她大胆地猜想：<strong>指数丢番图方程会不会总能等价于某个丢番图方程？</strong>这里的指数丢番图方程的意思是，变量可以出现在指数中，比如 <img src="/images/Hilbert%E7%AC%AC%E5%8D%81%E9%97%AE%E9%A2%98%E7%9A%84%E7%A1%AC%E7%A7%91%E6%99%AE%EF%BC%88%E4%B8%89%EF%BC%89%EF%BC%9A%E4%B8%80%E6%AE%B5%E5%8E%86%E5%8F%B2%EF%BC%88%E4%B8%8B%EF%BC%89/fig-022-34d1d3bd94.png" alt="" /> 这样的方程。
+&emsp;&emsp;即便是大数学家，也不意味着他的猜想都是对的——我们已经看到了Hilbert纲领全面失败的例子。事实上，Tarski的这个猜想也是错的，因此Robinson自然证不出来。她尝试无果，于是转而考虑：丢番图方程会不会其实具备表示指数的能力？她大胆地猜想：<strong>指数丢番图方程会不会总能等价于某个丢番图方程？</strong>这里的指数丢番图方程的意思是，变量可以出现在指数中，比如$2^x + y^z = 0$这样的方程。
 
 &emsp;&emsp;平心而论，我们也不能怪Tarski“猜错”。一个多项式方程不具备表达指数的能力，这是很自然的猜测；反倒是Robinson的猜测着实大胆。但是，Hilbert第十问题的解决就是离不开Robinson数次对解决方向的敏锐。
 
@@ -168,11 +173,11 @@ copyright_author: 'silverxz'
 
 &emsp;&emsp;Matiyasevich最后使用了一个丢番图方程来表达或者说编码所有的递归可枚举集。于是可以自然地提出其他问题：这样的方程最少需要多少变量？Matiyasevich刚开始给出的上界是200，后来一路被Robinson等人降低到14，再降到9。这不仅仅是“善后工作”，而是属于从Hilbert第十问题发展出的新问题。除此之外，解决Hilbert第十问题的工具和方法也被应用于处理数论、分析学（一些微分方程问题和积分问题）、博弈论中的一些判定问题，这在Matiyasevich的著作Hilbert's Tenth Problem中都可以看到。
 
-&emsp;&emsp;对于Hilbert第十问题本身来说，也可以有其他的推广问题：加上什么样的限制之后，可以让丢番图方程保持不可解或变得可解？不再要求整数解，推广到 <img src="/images/Hilbert%E7%AC%AC%E5%8D%81%E9%97%AE%E9%A2%98%E7%9A%84%E7%A1%AC%E7%A7%91%E6%99%AE%EF%BC%88%E4%B8%89%EF%BC%89%EF%BC%9A%E4%B8%80%E6%AE%B5%E5%8E%86%E5%8F%B2%EF%BC%88%E4%B8%8B%EF%BC%89/fig-023-34d4b75346.png" alt="" /> 上或其他更大的域上，是否能让它变得可解？这些问题中的一大部分都是open的。不过，那是交给其他“勇者”去做的事，我们的Matiyasevich, Robinson, Davis, Putnam的故事，就该在这里停步了。他们的功业浓缩入一句话当中:
+&emsp;&emsp;对于Hilbert第十问题本身来说，也可以有其他的推广问题：加上什么样的限制之后，可以让丢番图方程保持不可解或变得可解？不再要求整数解，推广到$\mathbb{Q}$上或其他更大的域上，是否能让它变得可解？这些问题中的一大部分都是open的。不过，那是交给其他“勇者”去做的事，我们的Matiyasevich, Robinson, Davis, Putnam的故事，就该在这里停步了。他们的功业浓缩入一句话当中:
 
 > MRDP定理(Matiyasevich-Robinson-Davis-Putnam). 递归可枚举集等价于丢番图集。
 
-&emsp;&emsp;Matiyasevich是唯一至今仍在世的人。后来他去研究了一些关于四色定理、黎曼 <img src="/images/Hilbert%E7%AC%AC%E5%8D%81%E9%97%AE%E9%A2%98%E7%9A%84%E7%A1%AC%E7%A7%91%E6%99%AE%EF%BC%88%E4%B8%89%EF%BC%89%EF%BC%9A%E4%B8%80%E6%AE%B5%E5%8E%86%E5%8F%B2%EF%BC%88%E4%B8%8B%EF%BC%89/fig-024-831bd22ee6.png" alt="" /> 函数的问题，虽然没做出什么太大的成果，但始终不曾离开数学，去年仍以76岁高龄作为唯一作者投稿了文章。
+&emsp;&emsp;Matiyasevich是唯一至今仍在世的人。后来他去研究了一些关于四色定理、黎曼$\zeta$函数的问题，虽然没做出什么太大的成果，但始终不曾离开数学，去年仍以76岁高龄作为唯一作者投稿了文章。
 
 &emsp;&emsp;Putnam或许是这个故事中最没有存在感的一位，因为他算是其他剧场来客串的。他的本职是哲学家，与Davis的合作是他不多的数学成果之一，但他在哲学中成果的地位和重要性很高。
 

@@ -5,6 +5,7 @@ tags: ['数学', '数论', '希尔伯特第十问题']
 categories: '数学'
 cover: '/images/Hilbert%E7%AC%AC%E5%8D%81%E9%97%AE%E9%A2%98%E7%9A%84%E7%A1%AC%E7%A7%91%E6%99%AE%EF%BC%88%E4%BA%8C%EF%BC%89%EF%BC%9A%E4%B8%80%E6%AE%B5%E5%8E%86%E5%8F%B2%EF%BC%88%E4%B8%8A%EF%BC%89/fig-001-d4db078819.png'
 copyright_author: 'silverxz'
+katex: true
 ---
 
 > 作者：silverxz
@@ -18,7 +19,7 @@ copyright_author: 'silverxz'
 
 &emsp;&emsp;很久很久以前，或者说，1800 年前，古希腊数学家 **Diophantus**（丢番图）研究了一大堆代数方程，那个时候的代数方程指的是由有理系数多项式构成的方程。他的研究很丰富，其中一项重点是：*一个方程有没有整数解。*
 
-&emsp;&emsp;对于一个有理系数方程，比如 ，我们可以把它的系数通分，两边相乘，分母去掉，从而变成一个整系数的方程 <img src="/images/Hilbert%E7%AC%AC%E5%8D%81%E9%97%AE%E9%A2%98%E7%9A%84%E7%A1%AC%E7%A7%91%E6%99%AE%EF%BC%88%E4%BA%8C%EF%BC%89%EF%BC%9A%E4%B8%80%E6%AE%B5%E5%8E%86%E5%8F%B2%EF%BC%88%E4%B8%8A%EF%BC%89/fig-002-99674c89d6.png" alt="" />。这不改变解。所以，研究就转变成了**整系数多项式方程整数解的存在性**。这个问题是 Diophantus 最先着重研究的，所以人们把整系数的多项式方程称作**丢番图方程**。
+&emsp;&emsp;对于一个有理系数方程，比如 ，我们可以把它的系数通分，两边相乘，分母去掉，从而变成一个整系数的方程$p_1 q_2 x^2 + p_2 q_1 y^2 = 1$。这不改变解。所以，研究就转变成了**整系数多项式方程整数解的存在性**。这个问题是 Diophantus 最先着重研究的，所以人们把整系数的多项式方程称作**丢番图方程**。
 
 &emsp;&emsp;请允许我使用“丢番图方程”而不是Diophantine方程，因为这个词我总是打错，而且我总不能写“Turing机”，那太奇怪了
 
@@ -26,7 +27,7 @@ copyright_author: 'silverxz'
 
 &emsp;&emsp;随着数学发展，丢番图方程的研究产生了更丰富的动机。但这种研究往往是针对某个或某类**特定的丢番图方程**去做的，而不是全部丢番图方程。这是因为特定的丢番图方程往往更有具体意义，或更具数学上的美感。
 
-&emsp;&emsp;比如，Fermat（费马）会研究 <img src="/images/Hilbert%E7%AC%AC%E5%8D%81%E9%97%AE%E9%A2%98%E7%9A%84%E7%A1%AC%E7%A7%91%E6%99%AE%EF%BC%88%E4%BA%8C%EF%BC%89%EF%BC%9A%E4%B8%80%E6%AE%B5%E5%8E%86%E5%8F%B2%EF%BC%88%E4%B8%8A%EF%BC%89/fig-003-3073f1e90c.png" alt="" /> 形式的丢番图方程的解并留下一句著名的*“我确信我想到了一种美妙的证明，可惜这里空白太小，写不下”*；但他恐怕不会特意去研究 <img src="/images/Hilbert%E7%AC%AC%E5%8D%81%E9%97%AE%E9%A2%98%E7%9A%84%E7%A1%AC%E7%A7%91%E6%99%AE%EF%BC%88%E4%BA%8C%EF%BC%89%EF%BC%9A%E4%B8%80%E6%AE%B5%E5%8E%86%E5%8F%B2%EF%BC%88%E4%B8%8A%EF%BC%89/fig-004-d9cdbb92ef.png" alt="" /> 这种“奇形怪状”的丢番图方程。类似地，线性丢番图方程 <img src="/images/Hilbert%E7%AC%AC%E5%8D%81%E9%97%AE%E9%A2%98%E7%9A%84%E7%A1%AC%E7%A7%91%E6%99%AE%EF%BC%88%E4%BA%8C%EF%BC%89%EF%BC%9A%E4%B8%80%E6%AE%B5%E5%8E%86%E5%8F%B2%EF%BC%88%E4%B8%8A%EF%BC%89/fig-005-ae5f051956.png" alt="" /> 对应于初等数论中的最大公因子和 Bézout 定理；<img src="/images/Hilbert%E7%AC%AC%E5%8D%81%E9%97%AE%E9%A2%98%E7%9A%84%E7%A1%AC%E7%A7%91%E6%99%AE%EF%BC%88%E4%BA%8C%EF%BC%89%EF%BC%9A%E4%B8%80%E6%AE%B5%E5%8E%86%E5%8F%B2%EF%BC%88%E4%B8%8A%EF%BC%89/fig-006-0ad4549e44.png" alt="" /> 是勾股数；Pell 方程 <img src="/images/Hilbert%E7%AC%AC%E5%8D%81%E9%97%AE%E9%A2%98%E7%9A%84%E7%A1%AC%E7%A7%91%E6%99%AE%EF%BC%88%E4%BA%8C%EF%BC%89%EF%BC%9A%E4%B8%80%E6%AE%B5%E5%8E%86%E5%8F%B2%EF%BC%88%E4%B8%8A%EF%BC%89/fig-007-081fd70b09.png" alt="" /> 对应于双曲线；<img src="/images/Hilbert%E7%AC%AC%E5%8D%81%E9%97%AE%E9%A2%98%E7%9A%84%E7%A1%AC%E7%A7%91%E6%99%AE%EF%BC%88%E4%BA%8C%EF%BC%89%EF%BC%9A%E4%B8%80%E6%AE%B5%E5%8E%86%E5%8F%B2%EF%BC%88%E4%B8%8A%EF%BC%89/fig-008-f952893b96.png" alt="" /> 对应于 Ramanujan（拉马努金）的一则经典轶事*“taxicab number”*……丢番图方程绝对比你想象的多得多，但大多数数学家关心的总是其中的一些特例。
+&emsp;&emsp;比如，Fermat（费马）会研究$x^n + y^n = z^n$形式的丢番图方程的解并留下一句著名的*“我确信我想到了一种美妙的证明，可惜这里空白太小，写不下”*；但他恐怕不会特意去研究$x^n + y^{6n} = (xyz)^{20n+3}$这种“奇形怪状”的丢番图方程。类似地，线性丢番图方程$ax + by = c$对应于初等数论中的最大公因子和 Bézout 定理；$x^2 + y^2 = z^2$是勾股数；Pell 方程$x^2 - ny^2 = 1$对应于双曲线；$w^3 + x^3 = y^3 + z^3$对应于 Ramanujan（拉马努金）的一则经典轶事*“taxicab number”*……丢番图方程绝对比你想象的多得多，但大多数数学家关心的总是其中的一些特例。
 
 &emsp;&emsp;注意这里的用词是“**大多数**”。然而世界上还有 Hilbert 这样的数学家存在：他的野心更大，关心全部的丢番图方程，也就是我们要讨论的 **Hilbert 第十问题**。
 
@@ -48,7 +49,9 @@ copyright_author: 'silverxz'
 
 &emsp;&emsp;这种朴素的直觉其实由来已久。我们会在数学学习中发现，某一类问题似乎有一套固定的解决方法，而我们只需要「机械地」执行这一套方法，就可以解决这一类问题。比如你肯定知道的：解一元二次方程的方法，只需要计算
 
-<img src="/images/Hilbert%E7%AC%AC%E5%8D%81%E9%97%AE%E9%A2%98%E7%9A%84%E7%A1%AC%E7%A7%91%E6%99%AE%EF%BC%88%E4%BA%8C%EF%BC%89%EF%BC%9A%E4%B8%80%E6%AE%B5%E5%8E%86%E5%8F%B2%EF%BC%88%E4%B8%8A%EF%BC%89/fig-009-dea34e8232.png" alt="" />
+$$
+x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}
+$$
 
 &emsp;&emsp;这就是一个非常机械的方法，如果要说的详细些，你可以说：第一步，**移项**；第二步，**合并同类项**，找到 **a, b, c** 三个量；第三步，计算 **2a**；第四步，计算……用这个方法，你可以机械地解出世界上所有的一元二次方程。
 
@@ -82,7 +85,7 @@ copyright_author: 'silverxz'
 
 # 可计算性：Gödel, Church, Turing
 
-&emsp;&emsp;所谓算法，无非是从一些给定的量出发“按部就班”执行一些操作，最后得到一个结果，而且这些操作得是人类或者机械能够完成的。在这种情景下，我们可以把它抽象成形如 <img src="/images/Hilbert%E7%AC%AC%E5%8D%81%E9%97%AE%E9%A2%98%E7%9A%84%E7%A1%AC%E7%A7%91%E6%99%AE%EF%BC%88%E4%BA%8C%EF%BC%89%EF%BC%9A%E4%B8%80%E6%AE%B5%E5%8E%86%E5%8F%B2%EF%BC%88%E4%B8%8A%EF%BC%89/fig-010-50eff20f85.png" alt="" /> 的函数。我们考虑，哪些 f 是「可计算」的，给定一个输入就能切实地计算出一个输出？
+&emsp;&emsp;所谓算法，无非是从一些给定的量出发“按部就班”执行一些操作，最后得到一个结果，而且这些操作得是人类或者机械能够完成的。在这种情景下，我们可以把它抽象成形如$f : \mathbb{N}^k \to \mathbb{N}$的函数。我们考虑，哪些 f 是「可计算」的，给定一个输入就能切实地计算出一个输出？
 
 &emsp;&emsp;率先动手的还是其实还是 Gödel，他在“杀死”完备性和一致性的两年后写了一篇论文，弄出了所谓的**一般递归函数**的概念。这个概念其实很复杂抽象，与我们编程时写的递归函数完全不同。Gödel 猜想“有限计算过程”等价于“递归过程”，但是他不太相信自己提出的一般递归函数确实囊括了所有可能的递归。也就是说，他对一般递归函数是否完全刻画了“可计算函数”的概念表示怀疑。
 

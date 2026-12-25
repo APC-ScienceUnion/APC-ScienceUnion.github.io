@@ -11,6 +11,7 @@ tags: []
 categories: []
 cover: '/images/Hilbert%E7%AC%AC%E5%8D%81%E9%97%AE%E9%A2%98%E7%9A%84%E7%A1%AC%E7%A7%91%E6%99%AE%EF%BC%88%E4%BA%8C%EF%BC%89%EF%BC%9A%E4%B8%80%E6%AE%B5%E5%8E%86%E5%8F%B2%EF%BC%88%E4%B8%8A%EF%BC%89/fig-001-d4db078819.png'
 copyright_author: 'silverxz'
+katex: true
 ---
 
 > Author: silverxz
@@ -24,7 +25,7 @@ Proofreader: Shiguang
 
 &emsp;&emsp;Once upon a time—or, more precisely, 1,800 years ago—the ancient Greek mathematician **Diophantus** studied a great many algebraic equations. At the time, that meant equations defined by polynomials with rational coefficients. His work covered many subjects, but one question kept recurring: *Does an equation have an integer solution?*
 
-&emsp;&emsp;For an equation with rational coefficients, we can put the coefficients over a common denominator, multiply both sides, and clear the denominator to obtain an equation with integer coefficients, such as <img src="/images/Hilbert%E7%AC%AC%E5%8D%81%E9%97%AE%E9%A2%98%E7%9A%84%E7%A1%AC%E7%A7%91%E6%99%AE%EF%BC%88%E4%BA%8C%EF%BC%89%EF%BC%9A%E4%B8%80%E6%AE%B5%E5%8E%86%E5%8F%B2%EF%BC%88%E4%B8%8A%EF%BC%89/fig-002-99674c89d6.png" alt="" />. This operation does not change the solutions. The problem therefore becomes **the existence of integer solutions to polynomial equations with integer coefficients**. Diophantus was the first to make this a major object of study, so such equations are called **Diophantine equations**.
+&emsp;&emsp;For an equation with rational coefficients, we can put the coefficients over a common denominator, multiply both sides, and clear the denominator to obtain an equation with integer coefficients, such as $p_1 q_2 x^2 + p_2 q_1 y^2 = 1$. This operation does not change the solutions. The problem therefore becomes **the existence of integer solutions to polynomial equations with integer coefficients**. Diophantus was the first to make this a major object of study, so such equations are called **Diophantine equations**.
 
 &emsp;&emsp;A note on terminology: I will keep writing *Diophantine equation* in full rather than resorting to an ungainly abbreviation. Admittedly, that means I must stop mistyping *Diophantine*—but mathematical prose has standards, and “Turing contraption” would look just as ridiculous.
 
@@ -32,7 +33,7 @@ Proofreader: Shiguang
 
 &emsp;&emsp;As mathematics developed, the study of Diophantine equations acquired more varied motivations. Most work, however, concerns a **particular Diophantine equation** or a particular family rather than all such equations. Specific equations usually carry a clearer meaning or greater mathematical beauty.
 
-&emsp;&emsp;Fermat, for example, studied solutions to Diophantine equations of the form <img src="/images/Hilbert%E7%AC%AC%E5%8D%81%E9%97%AE%E9%A2%98%E7%9A%84%E7%A1%AC%E7%A7%91%E6%99%AE%EF%BC%88%E4%BA%8C%EF%BC%89%EF%BC%9A%E4%B8%80%E6%AE%B5%E5%8E%86%E5%8F%B2%EF%BC%88%E4%B8%8A%EF%BC%89/fig-003-3073f1e90c.png" alt="" /> and left the famous remark, *“I have discovered a truly marvelous proof, which this margin is too narrow to contain.”* He was unlikely to single out a “strangely shaped” equation such as <img src="/images/Hilbert%E7%AC%AC%E5%8D%81%E9%97%AE%E9%A2%98%E7%9A%84%E7%A1%AC%E7%A7%91%E6%99%AE%EF%BC%88%E4%BA%8C%EF%BC%89%EF%BC%9A%E4%B8%80%E6%AE%B5%E5%8E%86%E5%8F%B2%EF%BC%88%E4%B8%8A%EF%BC%89/fig-004-d9cdbb92ef.png" alt="" />. Likewise, the linear Diophantine equation <img src="/images/Hilbert%E7%AC%AC%E5%8D%81%E9%97%AE%E9%A2%98%E7%9A%84%E7%A1%AC%E7%A7%91%E6%99%AE%EF%BC%88%E4%BA%8C%EF%BC%89%EF%BC%9A%E4%B8%80%E6%AE%B5%E5%8E%86%E5%8F%B2%EF%BC%88%E4%B8%8A%EF%BC%89/fig-005-ae5f051956.png" alt="" /> corresponds to greatest common divisors and Bézout's identity in elementary number theory; <img src="/images/Hilbert%E7%AC%AC%E5%8D%81%E9%97%AE%E9%A2%98%E7%9A%84%E7%A1%AC%E7%A7%91%E6%99%AE%EF%BC%88%E4%BA%8C%EF%BC%89%EF%BC%9A%E4%B8%80%E6%AE%B5%E5%8E%86%E5%8F%B2%EF%BC%88%E4%B8%8A%EF%BC%89/fig-006-0ad4549e44.png" alt="" /> describes Pythagorean triples; the Pell equation <img src="/images/Hilbert%E7%AC%AC%E5%8D%81%E9%97%AE%E9%A2%98%E7%9A%84%E7%A1%AC%E7%A7%91%E6%99%AE%EF%BC%88%E4%BA%8C%EF%BC%89%EF%BC%9A%E4%B8%80%E6%AE%B5%E5%8E%86%E5%8F%B2%EF%BC%88%E4%B8%8A%EF%BC%89/fig-007-081fd70b09.png" alt="" /> corresponds to a hyperbola; and <img src="/images/Hilbert%E7%AC%AC%E5%8D%81%E9%97%AE%E9%A2%98%E7%9A%84%E7%A1%AC%E7%A7%91%E6%99%AE%EF%BC%88%E4%BA%8C%EF%BC%89%EF%BC%9A%E4%B8%80%E6%AE%B5%E5%8E%86%E5%8F%B2%EF%BC%88%E4%B8%8A%EF%BC%89/fig-008-f952893b96.png" alt="" /> appears in the classic Ramanujan anecdote about the *taxicab number*... There are far more Diophantine equations than one might imagine, but most mathematicians focus on selected special cases.
+&emsp;&emsp;Fermat, for example, studied solutions to Diophantine equations of the form $x^n + y^n = z^n$ and left the famous remark, *“I have discovered a truly marvelous proof, which this margin is too narrow to contain.”* He was unlikely to single out a “strangely shaped” equation such as $x^n + y^{6n} = (xyz)^{20n+3}$. Likewise, the linear Diophantine equation $ax + by = c$ corresponds to greatest common divisors and Bézout's identity in elementary number theory; $x^2 + y^2 = z^2$ describes Pythagorean triples; the Pell equation $x^2 - ny^2 = 1$ corresponds to a hyperbola; and $w^3 + x^3 = y^3 + z^3$ appears in the classic Ramanujan anecdote about the *taxicab number*... There are far more Diophantine equations than one might imagine, but most mathematicians focus on selected special cases.
 
 &emsp;&emsp;The important word is “**most**.” There are also mathematicians like Hilbert, whose ambitions extended to every Diophantine equation. This brings us to **Hilbert's Tenth Problem**.
 
@@ -54,7 +55,9 @@ Proofreader: Shiguang
 
 &emsp;&emsp;This intuitive idea is ancient. In mathematics, we often find that a class of problems has a fixed method of solution. By following that method “mechanically,” we can solve every problem in the class. A familiar example is the quadratic formula: to solve a quadratic equation, we need only calculate
 
-<img src="/images/Hilbert%E7%AC%AC%E5%8D%81%E9%97%AE%E9%A2%98%E7%9A%84%E7%A1%AC%E7%A7%91%E6%99%AE%EF%BC%88%E4%BA%8C%EF%BC%89%EF%BC%9A%E4%B8%80%E6%AE%B5%E5%8E%86%E5%8F%B2%EF%BC%88%E4%B8%8A%EF%BC%89/fig-009-dea34e8232.png" alt="" />
+$$
+x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}
+$$
 
 &emsp;&emsp;This is a thoroughly mechanical method. In more detail, one might say: first, **move terms from one side to the other**; second, **combine like terms** and identify **a, b, and c**; third, calculate **2a**; fourth, calculate... By following these steps mechanically, one can solve every quadratic equation in the world.
 
@@ -88,7 +91,7 @@ Proofreader: Shiguang
 
 # Computability: Gödel, Church, and Turing
 
-&emsp;&emsp;An algorithm starts with given quantities, performs operations step by step, and eventually produces a result. Those operations must be executable by a human or a machine. We can abstract such a process as a function of the form <img src="/images/Hilbert%E7%AC%AC%E5%8D%81%E9%97%AE%E9%A2%98%E7%9A%84%E7%A1%AC%E7%A7%91%E6%99%AE%EF%BC%88%E4%BA%8C%EF%BC%89%EF%BC%9A%E4%B8%80%E6%AE%B5%E5%8E%86%E5%8F%B2%EF%BC%88%E4%B8%8A%EF%BC%89/fig-010-50eff20f85.png" alt="" />. Which functions f are “computable,” in the sense that a given input can actually be used to calculate an output?
+&emsp;&emsp;An algorithm starts with given quantities, performs operations step by step, and eventually produces a result. Those operations must be executable by a human or a machine. We can abstract such a process as a function of the form $f: \mathbb{N}^k \to \mathbb{N}$. Which functions f are “computable,” in the sense that a given input can actually be used to calculate an output?
 
 &emsp;&emsp;Gödel was again the first to make progress. Two years after “killing” completeness and consistency, he published a paper introducing the notion of **general recursive functions**. This is a difficult, abstract concept, quite different from the recursive functions used in programming. Gödel conjectured that “finite computational procedures” were equivalent to “recursive procedures,” but he did not fully trust that his general recursive functions encompassed every possible recursion. In other words, he doubted that they completely characterized the concept of a computable function.
 

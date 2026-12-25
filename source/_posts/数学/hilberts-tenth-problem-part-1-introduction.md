@@ -11,6 +11,7 @@ tags: []
 categories: []
 cover: '/images/Hilbert%E7%AC%AC%E5%8D%81%E9%97%AE%E9%A2%98%E7%9A%84%E7%A1%AC%E7%A7%91%E6%99%AE%EF%BC%88%E4%B8%80%EF%BC%89%E5%BC%95%E8%AE%BA/fig-001-d4db078819.png'
 copyright_author: 'silverxz'
+katex: true
 ---
 
 > Author: silverxz
@@ -31,7 +32,7 @@ copyright_author: 'silverxz'
 
 > Given a **Diophantine equation** in any number of unknowns: devise a procedure that determines, in finitely many operations, whether the equation has an integer solution.
 
-&emsp;&emsp;What is a Diophantine equation? Simply put, it is an **equation defined by a multivariable polynomial with integer coefficients**. For example, <img src="/images/Hilbert%E7%AC%AC%E5%8D%81%E9%97%AE%E9%A2%98%E7%9A%84%E7%A1%AC%E7%A7%91%E6%99%AE%EF%BC%88%E4%B8%80%EF%BC%89%E5%BC%95%E8%AE%BA/fig-003-9dd80faa88.jpg" alt="" />, or, for something more complicated, <img src="/images/Hilbert%E7%AC%AC%E5%8D%81%E9%97%AE%E9%A2%98%E7%9A%84%E7%A1%AC%E7%A7%91%E6%99%AE%EF%BC%88%E4%B8%80%EF%BC%89%E5%BC%95%E8%AE%BA/fig-004-0f6c866057.jpg" alt="" />. Any polynomial equation with integer coefficients qualifies. Diophantine equations encompass many familiar problems. For example, <img src="/images/Hilbert%E7%AC%AC%E5%8D%81%E9%97%AE%E9%A2%98%E7%9A%84%E7%A1%AC%E7%A7%91%E6%99%AE%EF%BC%88%E4%B8%80%EF%BC%89%E5%BC%95%E8%AE%BA/fig-005-ce35ad0aa6.jpg" alt="" /> is the Diophantine equation for Pythagorean triples, while <img src="/images/Hilbert%E7%AC%AC%E5%8D%81%E9%97%AE%E9%A2%98%E7%9A%84%E7%A1%AC%E7%A7%91%E6%99%AE%EF%BC%88%E4%B8%80%EF%BC%89%E5%BC%95%E8%AE%BA/fig-006-8b784ffcf4.jpg" alt="" /> is the equation associated with Fermat's Last Theorem. The scope is enormous: the statement is simple, but the problem is intricate and important.
+&emsp;&emsp;What is a Diophantine equation? Simply put, it is an **equation defined by a multivariable polynomial with integer coefficients**. For example, $x_1^2 + x_2 = 2x_3 - 5$, or, for something more complicated, $3x_1^2 - x_1 x_2 x_3 + x_1 x_3^2 + x_4 = 0$. Any polynomial equation with integer coefficients qualifies. Diophantine equations encompass many familiar problems. For example, $x^2 + y^2 = z^2$ is the Diophantine equation for Pythagorean triples, while $x^n + y^n = z^n$ is the equation associated with Fermat's Last Theorem. The scope is enormous: the statement is simple, but the problem is intricate and important.
 
 &emsp;&emsp;The crucial point lies in the second half: devise a **procedure** (process) that, in a **finite number of operations**, **determines**...
 

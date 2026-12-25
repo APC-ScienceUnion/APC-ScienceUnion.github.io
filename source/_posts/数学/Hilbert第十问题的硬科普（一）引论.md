@@ -5,6 +5,7 @@ tags: ['数学', '数论', '希尔伯特第十问题']
 categories: '数学'
 cover: '/images/Hilbert%E7%AC%AC%E5%8D%81%E9%97%AE%E9%A2%98%E7%9A%84%E7%A1%AC%E7%A7%91%E6%99%AE%EF%BC%88%E4%B8%80%EF%BC%89%E5%BC%95%E8%AE%BA/fig-001-d4db078819.png'
 copyright_author: 'silverxz'
+katex: true
 ---
 
 > 作者：silverxz
@@ -25,7 +26,7 @@ copyright_author: 'silverxz'
 
 > 给定一个**丢番图方程**，带有任意数量的未知数：设计一个过程，在有限次运算内确定这个方程是否有整数解。
 
-&emsp;&emsp;什么是丢番图方程？很简单，就是**整系数多变量多项式的方程**。比如，<img src="/images/Hilbert%E7%AC%AC%E5%8D%81%E9%97%AE%E9%A2%98%E7%9A%84%E7%A1%AC%E7%A7%91%E6%99%AE%EF%BC%88%E4%B8%80%EF%BC%89%E5%BC%95%E8%AE%BA/fig-003-9dd80faa88.jpg" alt="" />，或者再复杂一点，<img src="/images/Hilbert%E7%AC%AC%E5%8D%81%E9%97%AE%E9%A2%98%E7%9A%84%E7%A1%AC%E7%A7%91%E6%99%AE%EF%BC%88%E4%B8%80%EF%BC%89%E5%BC%95%E8%AE%BA/fig-004-0f6c866057.jpg" alt="" />。只要是多项式，系数都是整数，就行。读者可以发现，丢番图方程蕴含了许多我们熟知的东西。比如 <img src="/images/Hilbert%E7%AC%AC%E5%8D%81%E9%97%AE%E9%A2%98%E7%9A%84%E7%A1%AC%E7%A7%91%E6%99%AE%EF%BC%88%E4%B8%80%EF%BC%89%E5%BC%95%E8%AE%BA/fig-005-ce35ad0aa6.jpg" alt="" /> 是代表勾股数的丢番图方程，而 <img src="/images/Hilbert%E7%AC%AC%E5%8D%81%E9%97%AE%E9%A2%98%E7%9A%84%E7%A1%AC%E7%A7%91%E6%99%AE%EF%BC%88%E4%B8%80%EF%BC%89%E5%BC%95%E8%AE%BA/fig-006-8b784ffcf4.jpg" alt="" /> 则是费马大定理对应的丢番图方程。由此足可见，这个问题很大，表述简单但非常复杂，也很有价值。
+&emsp;&emsp;什么是丢番图方程？很简单，就是**整系数多变量多项式的方程**。比如，$x_1^2 + x_2 = 2x_3 - 5$，或者再复杂一点，$3x_1^2 - x_1 x_2 x_3 + x_1 x_3^2 + x_4 = 0$。只要是多项式，系数都是整数，就行。读者可以发现，丢番图方程蕴含了许多我们熟知的东西。比如$x^2 + y^2 = z^2$是代表勾股数的丢番图方程，而$x^n + y^n = z^n$则是费马大定理对应的丢番图方程。由此足可见，这个问题很大，表述简单但非常复杂，也很有价值。
 
 &emsp;&emsp;但真正值得关注的点是后半句：设计一个**过程**(process)，在**有限次运算**内**确定**……
 
