@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T07:19:59+00:00",
+  "updated_at": "2026-12-24T17:17:40+00:00",
   "providers": {
     "bing": {
-      "date": "2026-12-21",
-      "title": "梦莲湖，班夫国家公园，加拿大 ",
-      "headline": "梦莲湖，班夫国家公园，加拿大 ",
-      "subtitle": "班夫的美景",
-      "description": "梦莲湖坐落于班夫国家公园群峰之间，是加拿大最迷人的山间景观之一。冰川融水汇入湖中，使湖水呈现鲜亮的蓝绿色；高耸的十峰谷群峰环绕四周。冰川融水携带的细小岩石颗粒散射阳光，造就了湖水独特的色彩。站在湖岸，云杉和冷杉林为眼前的景色勾勒出边框；沿着徒步小径，还可以从不同角度欣赏周围的加拿大落基山脉。这是一幅由冰、岩石与岁月共同雕琢的画卷。\n梦莲湖这层蓝绿色，其实和染色的道理不太一样。冰川像慢速砂纸，把岩体磨成极细的岩粉；融水带着它进湖，大颗粒先沉，细颗粒能悬很久。阳光撞上这些微粒，蓝绿波段更容易被散开，再折回眼里。看着像水本身发亮，实则靠悬浮物替它挑光；风停、水面平静时，群峰的倒影才更容易看清。",
-      "copyright": "© sara_winter/Getty Images",
-      "source_page_url": "https://bing.ee123.net/img/?date=20261221&size=1920x1080&imgtype=jpg&type=json",
-      "source_image_url": "https://cn.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_1920x1080.jpg",
-      "fetched_url": "https://cn.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_1920x1080.jpg",
+      "date": "2026-12-25",
+      "title": "冬日里的驯鹿，拉普兰大区，芬兰 ",
+      "headline": "冬日里的驯鹿，拉普兰大区，芬兰 ",
+      "subtitle": "节日快乐！",
+      "description": "这只小驯鹿从芬兰拉普兰大区的树林里探出头来，走在结冰的地面上也毫不费力。\n在北极地区，驯鹿（在北美洲也称 caribou）早已适应了大雪、严寒和昏暗的白昼。它们的眼睛极为敏锐，皮毛厚实，宽大而锋利的蹄子既能刨雪，又能在冰面上抓牢。原住民萨米人很早就开始放牧驯鹿，让它们拉雪橇运送人员和货物。\n所以，要想象驯鹿载着圣诞老人飞过夜空，或许并不难。克莱门特·克拉克·摩尔就在他于1823年发表的诗作《圣诞前夜》中描绘了这一幕。早在那之前，人们就把驯鹿与雪地和雪橇联系在一起；古北欧传统中关于会飞的动物的传说，也可能促成了这个故事。这首诗让驯鹿成了圣诞老人雪橇的固定搭档，也成了节日传统的标志。今天如果你也过圣诞节，祝你节日快乐！\n驯鹿的蹄子还有个容易漏掉的小机关。冬天雪变硬时，蹄垫会收紧，外圈露出的蹄缘更利，像给鞋底换上防滑边；夏天地面湿软，蹄垫又变厚变软，踩在苔原上更稳。看着只是同一副蹄子在换季，其实连肌腱和血管也在配合：血流会绕开蹄部最冷的地方，先给回流的血加温，免得热量一路散掉。所以结冰的地面上，它靠的并不只是蛮力站稳，蹄子随季节改形状，才是关键。",
+      "copyright": "© Oliver Borchert/Shutterstock",
+      "source_page_url": "https://bing.ee123.net/img/?date=20261225&size=1920x1080&imgtype=jpg&type=json",
+      "source_image_url": "https://cn.bing.com/th?id=OHR.LittleReindeer_ZH-CN2132257653_1920x1080.jpg",
+      "fetched_url": "https://cn.bing.com/th?id=OHR.LittleReindeer_ZH-CN2132257653_1920x1080.jpg",
       "mime": "image/jpeg",
-      "local_url": "/images/daily/bing-2026-12-21-1624f4d72ca2.jpg",
-      "image_path": "/images/daily/bing-2026-12-21-1624f4d72ca2.jpg",
-      "bytes": 333246,
-      "sha256": "1624f4d72ca2e66dee119b3d8b55d19832f6b9c58dbfb049fd7a4816b2c31b99"
+      "local_url": "/images/daily/bing-2026-12-25-a5236a87cb31.jpg",
+      "image_path": "/images/daily/bing-2026-12-25-a5236a87cb31.jpg",
+      "bytes": 336897,
+      "sha256": "a5236a87cb310eef5692bface831e6101e91c9d93a04dd64bbac719ef09b003d"
     },
     "apod": {
       "date": "2026-09-29",
@@ -37,19 +37,19 @@
       "sha256": "5b2ab38fe6757cb9e8423fddb427e4ce6f8e40aeeef131a29f5aea87131579e9"
     },
     "wikipedia": {
-      "date": "2026-12-21",
-      "title": "Photograph of Gustave Doré by Nadar, between 1856 and 1858",
-      "description": "Photograph of Gustave Doré . Salted paper print. On the upper right-hand corner of the mount, in black ink, is written \"G. Doré\", though this is eliminated in the restorations. Dimensions: Image: 23.5 × 18.7 cm (9 1/4 × 7 3/8 in.) Mount: 24.1 × 19.2 cm (9 1/2 × 7 9/16 in.)",
-      "copyright": "Nadar / Adam Cuerden · Getty Museum Object number: 84.XM.436.98 · Public domain",
-      "article_url": "https://commons.wikimedia.org/wiki/File:Photograph_of_Gustave_Dor%C3%A9_by_Nadar,_between_1856_and_1858.jpg",
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Photograph_of_Gustave_Dor%C3%A9_by_Nadar,_between_1856_and_1858.jpg",
-      "source_image_url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Photograph_of_Gustave_Dor%C3%A9_by_Nadar%2C_between_1856_and_1858.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "fetched_url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Photograph_of_Gustave_Dor%C3%A9_by_Nadar%2C_between_1856_and_1858.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "date": "2026-12-25",
+      "title": "\"The Adoration of the Shepherds\"; given as \"Shepherds Bow\" by the Google Art Project.",
+      "description": "A Ukrainian religious painting, from an iconostasis, showing the Adoration of the Shepherds . Tempera on wood.",
+      "copyright": "Unknown · -gGQl9LwX5IzIw at Google Cultural Institute , zoom level maximum · Public domain",
+      "article_url": "https://commons.wikimedia.org/wiki/File:Shepherds_Bow_-_Google_Art_Project.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Shepherds_Bow_-_Google_Art_Project.jpg",
+      "source_image_url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Shepherds_Bow_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "fetched_url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Shepherds_Bow_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "mime": "image/jpeg",
-      "local_url": "/images/daily/wikipedia-2026-12-21-0761193e8d59.jpg",
-      "image_path": "/images/daily/wikipedia-2026-12-21-0761193e8d59.jpg",
-      "bytes": 5228490,
-      "sha256": "0761193e8d597062d0f816678809118c154ba026e9c6228c342300bb299bfe4a"
+      "local_url": "/images/daily/wikipedia-2026-12-25-8a0bbbf5ec2d.jpg",
+      "image_path": "/images/daily/wikipedia-2026-12-25-8a0bbbf5ec2d.jpg",
+      "bytes": 2585458,
+      "sha256": "8a0bbbf5ec2ddf072e4e2c0c343ef7b9277d10a3c8d36b5d6b3894f5b94135a7"
     }
   }
 }
