@@ -1,6 +1,6 @@
 ---
 layout: post
-title: 'Lobachevskian Geometry'
+title: 'The Lonely Mathematician: Lobachevsky'
 date: 2026-12-25 12:00:00
 author: '长崎爱音斯坦'
 copyright_author: '长崎爱音斯坦'
@@ -17,7 +17,7 @@ cover: '/images/罗氏几何/cover.png'
 ---
 
 {% note blue 'fas fa-compass-drafting' %}
-Even an elementary school student knows that the angles of a triangle add up to 180°. Two hundred years ago, though, a mathematician named Lobachevsky from the remote Russian city of Kazan dared to suggest that they could add up to less than 180°. He was mocked as a crank without common sense and was only vindicated after his death. What does this strange new geometry actually look like? And is our universe truly “flat”? Let’s measure a cosmic triangle stretching across ten billion light-years.
+Even an elementary school student knows that the angles of a triangle add up to 180°. Two hundred years ago, though, a mathematician named Lobachevsky from the remote Russian city of Kazan dared to suggest that the angles of a triangle could add up to less than 180°. He was mocked as a crank without common sense and was only vindicated after his death. What does this strange new geometry actually look like? And is our universe truly “flat”? Let’s measure the interior angles of a cosmic triangle stretching across ten billion light-years.
 {% endnote %}
 
 <div class="bili-contributor" style="margin:0 0 1.5em;border:1px solid rgba(251,114,153,.32);border-radius:14px;background:linear-gradient(115deg,rgba(251,114,153,.08),rgba(0,174,236,.05))">
@@ -41,6 +41,8 @@ In late 1998, scientists in Antarctica launched a giant high-altitude balloon ca
 You might be wondering, “Did these scientists have nothing better to do? Every elementary schooler knows the angles of a triangle add up to 180°. Why launch a fleet of satellites just to check?”
 
 They weren’t wasting their time—the angles of that triangle really didn’t have to sum to 180°. Still, you can hardly be blamed for thinking so; intuition pulls us in that direction. After all, the first person in history to seriously argue that a triangle’s angles add up to less than 180° was called a madman and a fraud, mocked and denounced for the rest of his life. That story starts more than two centuries ago.
+
+## A rebellious youth in Russia’s dark years
 
 It was the late eighteenth century, and the Russian Empire stood at the tail end of a golden age.
 
@@ -79,6 +81,8 @@ Most scholars chasing papers, promotions, and prestige pick narrow, safe, manage
 In early 1826, the political climate finally loosened. Magnitsky’s patrons in St. Petersburg fell one after another; Tsar Alexander I had died late the previous year, and the new tsar, Nicholas I, despised Magnitsky. Anyone paying attention could see his days were numbered.
 
 Seizing that narrow opening, on February 23, 1826, Lobachevsky stepped up to the lectern in Kazan University’s Department of Physics and Mathematics and read a paper to his colleagues that should have echoed through the ages.
+
+## Undercutting the fifth axiom
 
 What exactly had Lobachevsky written?
 
@@ -119,6 +123,8 @@ What other strange results appear in Lobachevsky’s world? For one, the angles 
 Most people facing such results would have done what Saccheri did: declare the consequences absurd, throw out the assumption, claim proof by contradiction, and conclude Euclid’s fifth axiom stood unshaken. Lobachevsky wasn’t most people. Amid the apparent absurdity, he saw something startling: **the new geometric structure he had built was internally consistent, free of contradiction.**
 
 That sparked a bold thought. If his geometry matched classical geometry on small scales, what if reality turned out to be Lobachevskian on grand scales? Between 1829 and 1830, Lobachevsky gathered astronomical observations hoping to spot a triangle whose angles fell short of 180°. When astronomers observe the same star six months apart, the baseline between the two vantage points is roughly the diameter of Earth’s orbit. Lobachevsky took that diameter as the base of an enormous triangle with Sirius at the apex. His calculations showed that any deviation from 180° lay inside observational error. His search for an angular defect had failed.
+
+## Iron curtain and the “crank” rector
 
 How would the world judge an abstract theory with no physical proof? Let’s rewind to February 23, 1826, in the lecture hall at Kazan University.
 
@@ -162,6 +168,8 @@ In 1842, a devastating fire burned down half of Kazan. Past fifty, Lobachevsky d
 
 He also made contributions in economics and agriculture. He helped found the Kazan Economic Society and promoted modernization in farming, industry, trade, and public health across the Volga region. He imported and bred improved sheep, refined wool-washing methods, planted Siberian cedars along the Volga, improved beekeeping, and redesigned water mills.
 
+## A kindred spirit in Göttingen
+
 Through it all, he never abandoned his new geometry. If Russian academia refused to listen, he would look to Western Europe. St. Petersburg was only Russia’s center; Western Europe—home to masters like Gauss and Cauchy—was the center of the mathematical world. It was his last hope.
 
 In 1837, he published a French paper, *Imaginary Geometry*, in Germany’s prestigious *Crelle’s Journal*. In 1840, he followed it with a concise German booklet in Berlin, *Geometrical Researches on the Theory of Parallels*, distilling his core ideas into clear, readable prose.
@@ -198,6 +206,8 @@ Though he never endorsed Lobachevsky publicly, in 1842 Gauss personally nominate
 
 Sadly, Gauss never spoke a single public word on Lobachevsky’s behalf during his lifetime. To the world, Lobachevsky remained the stubborn, eccentric madman from a distant provincial town.
 
+## Darkest hour and late vindication
+
 Soon his life entered its cruelest chapter.
 
 In 1846 came his darkest hour: after thirty years of devoted service to Kazan University, Lobachevsky was dismissed from the rectorship, aided by underhanded bureaucratic maneuvering. In old age he fell deep into debt and even had to mortgage his house to stay afloat. In 1852, his eldest son Aleksei, in whom he had placed great hopes, died early of tuberculosis. Over his last years, Lobachevsky’s eyesight deteriorated rapidly until his world sank into darkness. Still, he refused to abandon geometry. In 1855, for Kazan University’s fiftieth anniversary, nearly blind and sitting in a dimly lit room, he dictated his final mathematical treatise—*Pangeometry*—word by word to a student in both French and Russian. On February 24, 1856, Lobachevsky died in Kazan at just 63.
@@ -213,6 +223,8 @@ There is a special surface called the **pseudosphere**, shaped like two flaring 
 Beltrami also laid to rest the fear of a contradiction lurking at theorem number ten thousand. He proved that **Lobachevskian geometry is relatively consistent**. Shortly afterward, the German mathematician Felix Klein went further, unifying flat, positively curved, and negatively curved geometries. Every theorem of Lobachevskian geometry can be mapped onto a theorem of Euclidean geometry. If Lobachevskian geometry ever produced a logical contradiction, Euclidean geometry would necessarily contain a corresponding contradiction too.
 
 By the end of the nineteenth century, Lobachevsky was completely vindicated. In 1893, Kazan University held a grand commemorative gathering, and institutions that had once ridiculed him rushed to apologize and pay tribute. In 1896, a bronze statue of Lobachevsky rose in the most prominent spot on Kazan University’s campus.
+
+## From relativity to the shape of the universe
 
 Then the early twentieth-century revolution in physics put Lobachevskian geometry center stage. Between 1909 and 1910, physicists Arnold Sommerfeld and Vladimir Varićak noticed that in special relativity, velocities don’t add directly the way they do in Newtonian mechanics; the speed of light sets an absolute ceiling. Plot out the three-dimensional space of relativistic velocities, and mathematically it turns out to be an exact **three-dimensional Lobachevskian hyperbolic space**. In 1915, Einstein formulated general relativity, explaining gravity as the curvature of spacetime. The mathematical framework it uses—Riemannian geometry—encompasses Lobachevskian geometry. Even in the standard model of modern cosmology, if the universe’s total energy density lies below the critical density, space on cosmic scales has negative curvature, making the universe one vast Lobachevskian hyperbolic space.
 
