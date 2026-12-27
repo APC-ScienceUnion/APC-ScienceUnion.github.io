@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050506">
+  <title>科普画廊 · 格物社</title>
+  <link rel="icon" href="data:,">
+  <!-- site-styles -->
+  <link rel="stylesheet" href="./gallery.css">
+  <link rel="stylesheet" href="./exhibits.css">
+</head>
+<body data-gallery="geography">
+  <header id="page-header" class="full_page"><!-- site-nav --></header>
+  <main>
+    <canvas class="backdrop" aria-hidden="true"></canvas>
+    <div class="trail"></div>
+    <section class="heading">
+      <h1></h1>
+    </section>
+    <section id="stage" aria-label="互动展品"></section>
+    <section id="phenomenon" hidden></section>
+    <aside id="story" hidden aria-label="地理词条"></aside>
+    <section id="feature" aria-live="polite"></section>
+    <div id="pager" aria-label="切换展品"></div>
+    <div id="tools"></div>
+    <button class="contents" data-action="index"><i data-icon="grid"></i><span></span></button>
+  </main>
+  <dialog id="panel" aria-labelledby="panel-title"></dialog>
+  <dialog id="lightbox" aria-label="原作预览"></dialog>
+  <script src="/gallery/GeographyCard/data.js"></script>
+  <script>window.geography = window.TERM_WIKI</script>
+  <script src="/gallery/ChemistryCard/data.js"></script>
+  <script type="module" src="./gallery.js"></script>
+</body>
+</html>

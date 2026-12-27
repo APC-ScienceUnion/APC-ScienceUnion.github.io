@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>科普画廊 · 四种设计</title>
+<style>
+*{box-sizing:border-box}
+body{height:100dvh;margin:0;display:grid;grid-template-rows:auto 1fr;background:#0d1015;font-family:"Segoe UI","Microsoft YaHei",sans-serif;color:#eaeef3}
+header,nav,a{display:flex;align-items:center}
+header{padding:0 2vw;height:56px;justify-content:space-between;border-bottom:1px solid #ffffff20}
+strong{font-size:14px;font-weight:500;letter-spacing:.08em}
+nav{gap:8px}
+a{text-decoration:none;color:#adb6c6;justify-content:center;gap:.56em;font-size:14px;letter-spacing:.05em;height:34px;padding:0 1.2em;border-radius:6px}
+a:hover{color:white;background:#ffffff0a}
+a[aria-current]{background:#f8f8f8;color:#14171b}
+b{font:600 13px Consolas,monospace}
+#solo{font-size:13px;padding:0}
+iframe{width:100%;height:100%;min-height:0;border:0}
+@media(max-width:800px){
+  header{height:48px;padding:0 2vw}
+  strong,#solo{display:none}
+  nav{width:100%;gap:0;justify-content:space-between}
+  a{height:30px;padding:0 .58em;font-size:clamp(11px,3.2vw,14px);gap:5px}
+}
+</style>
+</head>
+<body>
+<header>
+  <strong>科普画廊 · 主稿 A 星盘</strong>
+  <nav aria-label="切换方案">
+    <a href="#a" data-src="./#geography"><b>A</b>星盘</a>
+    <a href="#b" data-src="./orbital/"><b>B</b>地平线</a>
+    <a href="#c" data-src="./wave/"><b>C</b>潮场</a>
+    <a href="#d" data-src="./contour/"><b>D</b>等高线</a>
+  </nav>
+  <a id="solo" target="_blank" rel="noopener">单独打开 ↗</a>
+</header>
+<iframe title="交互设计预览"></iframe>
+<script>
+const options = [...document.querySelectorAll('nav a')]
+const frame = document.querySelector('iframe')
+function show () {
+  const label = options.find(a=>a.hash===location.hash) || options[0]
+  for (const option of options) option.removeAttribute('aria-current')
+  label.setAttribute('aria-current','page')
+  frame.src = label.dataset.src
+  document.querySelector('#solo').href = label.dataset.src
+}
+function select (event) {
+  if (event.ctrlKey || event.altKey || event.metaKey || event.target.matches('input,textarea')) return
+  const option = options[Number(event.key)-1]
+  if (option) option.click()
+}
+window.addEventListener('hashchange',show)
+window.addEventListener('keydown',select)
+frame.addEventListener('load',()=>{
+  frame.contentWindow.addEventListener('keydown',select)
+  document.querySelector('#solo').href = frame.contentWindow.location.href
+})
+for (const option of options) option.addEventListener('click',()=>{
+  if(option.hash===location.hash) show()
+})
+show()
+</script>
+</body>
+</html>

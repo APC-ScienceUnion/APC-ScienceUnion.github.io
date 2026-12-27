@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#040405">
+  <title>潮汐 · 地理名词卡片 · APC 科普画廊</title>
+  <link rel="stylesheet" href="./wave.css">
+  <link rel="icon" href="data:,">
+</head>
+<body>
+  <main>
+    <div id="field" aria-hidden="true"><canvas></canvas></div>
+    <header>
+      <a class="brand" href="/gallery/"><b>APC</b>科普画廊</a>
+      <nav aria-label="切换展区">
+        <a href="/gallery/PlantCard/">植物卡片</a>
+        <a href="../#geography" aria-current="page">地理名词卡片</a>
+        <a href="../#chemistry">化学名词卡片</a>
+        <a href="/gallery/ScienceLetter/">三行情书</a>
+      </nav>
+      <a class="globe" href="../#geography">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20M4 6q8 3.7 16 0M4 18q8-3.7 16 0"/></svg>
+        探索地球
+      </a>
+    </header>
+    <article>
+      <div class="eyebrow">
+        <svg viewBox="0 0 40 21"><path d="M0 5 Q5 0 10 5T20 5T30 5T40 5 M0 11 Q5 6 10 11T20 11T30 11T40 11 M0 17 Q5 12 10 17T20 17T30 17T40 17"/></svg>
+        水文与海洋 <span></span> <small>GEOGRAPHY &nbsp; N° 15</small>
+      </div>
+      <h1>潮汐<em lang="en">Tide</em></h1>
+      <p>月球和太阳的引潮力使海面周期性地升降。<br>潮水涌入喇叭形的钱塘江口，汇成壮观的涌潮。</p>
+      <a class="read" href="../#geography/tide">阅读词条 <svg viewBox="0 0 24 24"><path d="M1 12h21m-8-8 8 8-8 8"/></svg></a>
+    </article>
+    <footer>
+      <div class="location">
+        <svg viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0"/><circle cx="12" cy="10" r="2.75"/></svg>
+        钱塘江口 <small>30.4° N &nbsp; 120.6° E</small>
+      </div>
+      <button id="play" type="button" aria-label="暂停波浪">
+        <span class="spectrum" aria-hidden="true"></span>
+        <svg viewBox="0 0 24 24"><path class="pause" d="M9 6v12m6-12v12"/><path class="resume" d="M8 5 19 12 8 19Z"/></svg>
+      </button>
+    </footer>
+  </main>
+  <script type="module" src="./wave.js"></script>
+</body>
+</html>

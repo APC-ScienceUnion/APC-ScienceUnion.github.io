@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>潮汐 · APC 科普画廊</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header>
+  <a href="/gallery/" class="brand" aria-label="APC 科普画廊">
+    <svg viewBox="-25 -25 50 50" stroke="currentColor" stroke-width="2.1" fill="none" aria-hidden="true">
+      <g transform="rotate(-32)"><ellipse rx="22" ry="22"/><ellipse rx="15" ry="22"/><ellipse rx="8" ry="22"/><path d="M0 -22V22"/></g>
+    </svg>
+    <strong>APC</strong> 科普画廊
+  </a>
+  <nav aria-label="展区">
+    <a href="/gallery/PlantCard/">植物卡片</a>
+    <a href="../#geography" aria-current="page">地理名词卡片</a>
+    <a href="../#chemistry">化学名词卡片</a>
+    <a href="/gallery/ScienceLetter/">三行情书</a>
+  </nav>
+  <a href="../#geography" class="all">探索地球 <span>↗</span></a>
+</header>
+<main>
+  <section id="map" aria-label="地球上的地理现象">
+    <canvas id="sphere" aria-label="拖动旋转地球。海洋线纹为装饰，位置仅供示意。" title="拖动旋转地球，按 Home 键回到示例地点"></canvas>
+    <div id="target">
+      <a class="spot" href="../#geography/tide" aria-label="阅读地点相关词条"></a>
+      <a href="../#geography/tide" class="tag">
+        <strong>钱塘江口</strong>
+        <small>30.4°N　120.6°E</small>
+      </a>
+    </div>
+  </section>
+  <article>
+    <div class="chapter"><span>02</span><i></i>地理名词卡片 <b>/</b> <span id="category">水文与海洋</span></div>
+    <div class="title">
+      <h1 aria-live="polite">潮汐</h1>
+      <div id="english" lang="en">Tide</div>
+    </div>
+    <p id="intro"></p>
+    <a class="read" href="../#geography/tide"><span><svg viewBox="0 0 32 32"><path d="M3 16H29 M17 4L29 16L17 28"/></svg></span>阅读词条</a>
+    <footer>
+      <button type="button" class="prev" aria-label="上一个词条">←</button>
+      <div class="number"><span id="count">15</span><div class="ruler"></div>25</div>
+      <button type="button" class="next" aria-label="下一个词条">→</button>
+    </footer>
+  </article>
+</main>
+<svg class="grain" width="100%" height="100%" aria-hidden="true">
+  <filter id="noise"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" stitchTiles="stitch"/></filter>
+  <rect width="100%" height="100%" filter="url(#noise)"/>
+</svg>
+<script src="/gallery/GeographyCard/data.js"></script>
+<script>window.geography=window.TERM_WIKI</script>
+<script type="module" src="./map.js"></script>
+</body>
+</html>

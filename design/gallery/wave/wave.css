@@ -1,0 +1,77 @@
+* { box-sizing:border-box }
+:root { font-family:"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif; --fire:#ff9152; color:#faf8f5; background:#040405; --gutter:5vw }
+body,h1,p { margin:0 }
+main { min-height:max(100svh,580px); position:relative; isolation:isolate; display:grid; grid-template-rows:auto 1fr auto; overflow:hidden }
+#field { position:absolute; inset:0; z-index:-2; background:radial-gradient(ellipse 38% 53% at 69% 37%,#1e0906,#070404 63%,transparent) }
+canvas { display:block; width:100%; height:100%; mix-blend-mode:screen }
+a,button { color:inherit; text-decoration:none; display:flex; align-items:center; transition:color .25s, background-color .25s, transform .32s, opacity .32s; font:inherit }
+a:focus-visible,button:focus-visible { outline:2px solid var(--fire); outline-offset:5px }
+svg { width:1.32em; height:1.32em; stroke:currentColor; fill:none; stroke-width:1.5; stroke-linecap:round; stroke-linejoin:round }
+header,footer { display:flex; align-items:center; padding:0 var(--gutter); justify-content:space-between }
+header { min-height:112px; height:13svh; gap:5vw }
+.brand { font-size:clamp(19px,1.47vw,32px); font-weight:650; gap:.56em; white-space:nowrap }
+.brand b { font:italic 1000 1.67em/.9 "Arial Black",Arial,sans-serif; letter-spacing:-.092em; margin-right:.31em; transform:scaleX(1.07); transform-origin:left }
+nav { display:flex; gap:3.5vw; margin-left:auto }
+nav a,.globe { font-size:clamp(14px,1.05vw,21px); font-weight:500; white-space:nowrap }
+nav a { opacity:.73; position:relative; padding-block:1em }
+nav a:hover,nav [aria-current] { opacity:1 }
+nav [aria-current]::after { content:""; width:1.5em; height:2px; background:var(--fire); position:absolute; inset:auto 0 0; margin:auto; border-radius:1px }
+.globe { gap:.6em }
+.globe:hover { color:var(--fire) }
+article { margin:0 0 1vh 9vw; align-self:center; width:max-content; position:relative }
+.eyebrow { display:flex; align-items:center; gap:.85em; font-size:clamp(14px,1.1vw,20px); letter-spacing:.12em; color:var(--fire) }
+.eyebrow svg { width:2em; height:1.15em; stroke-width:1.72 }
+.eyebrow span { height:1px; width:2em; background:currentColor; opacity:.66; margin:0 .25em }
+.eyebrow small { font-size:.72em; font-weight:500; font-family:Arial,sans-serif; letter-spacing:.18em }
+h1 { font-family:"PingFang SC","Microsoft YaHei",sans-serif; font-size:clamp(100px,min(10.7vw,21svh),230px); font-weight:600; letter-spacing:-.05em; line-height:1.28; margin:.14em 0 .16em -.035em; display:flex; align-items:baseline }
+h1 em { font:italic normal .38em/1 Georgia,serif; color:var(--fire); letter-spacing:-.04em; margin-left:.42em }
+article p { font-size:clamp(15px,min(1.25vw,2.5svh),25px); color:#efeaeb; line-height:1.98; letter-spacing:.028em; text-shadow:0 1px 5px #090807 }
+.read { gap:1em; font-weight:500; width:max-content; font-size:clamp(15px,1.12vw,22px); margin-top:clamp(30px,5.6svh,76px); letter-spacing:.08em }
+.read svg { order:-1; width:3.1em; height:3.1em; padding:.9em; border-radius:50%; color:#111; background:var(--fire); transition:transform .3s, background .3s }
+.read:hover svg { background:#ffcd92; transform:scale(1.1) }
+.read:hover { color:var(--fire) }
+[hidden] { display:none }
+footer { height:12svh; min-height:78px; color:#e1dbd6; background:linear-gradient(transparent, #04040580) }
+.location { display:flex; align-items:center; gap:.67em; font-size:clamp(13px,.95vw,18px); letter-spacing:.08em }
+.location small { margin-left:.8em; font:normal .84em "Consolas",monospace; letter-spacing:.06em; color:#ccc3bf }
+#play { gap:1.4em; background:none; border:none; padding:0; cursor:pointer }
+#play svg { width:44px; height:44px; padding:10px; border-radius:50%; border:1px solid #ffffff66; stroke-width:2.15; transition:border-color .25s }
+#play:hover svg { color:var(--fire); border-color:currentColor }
+.resume { fill:currentColor; stroke:none }
+[data-paused] .pause,:root:not([data-paused]) .resume { display:none }
+.spectrum { display:flex; align-items:center; gap:4px }
+.spectrum i { background:#ffd6b6; width:1px; height:var(--h); opacity:.9; animation:wave 1.3s var(--start) ease-in-out alternate infinite }
+@keyframes wave { from {transform:scaleY(.25)} to {transform:scaleY(1.25)} }
+[data-paused] .spectrum i { animation-play-state:paused }
+@media (max-width:1100px) {
+  :root { --gutter:4.5vw }
+  article { margin-left:7vw }
+  nav { gap:2.5vw }
+  header { gap:3.5vw }
+}
+@media (max-aspect-ratio:11/10), (max-width:810px) {
+  :root { --gutter:6vw }
+  header { display:grid; grid-template-columns:1fr auto; grid-template-rows:1fr auto; gap:0; height:122px; min-height:0 }
+  .brand { font-size:18px }
+  .globe { justify-self:end }
+  nav { grid-area:2/1/3/3; width:100%; justify-content:space-between }
+  nav a,.globe { font-size:clamp(12px,3.25vw,16px) }
+  main { min-height:max(100svh,795px); grid-template-rows:auto 1fr auto }
+  #field { top:38%; height:62%; bottom:auto; mask-image:linear-gradient(transparent,#000 14%) }
+  article { margin:clamp(36px,5svh,70px) 0 0 var(--gutter); align-self:start }
+  .eyebrow { font-size:12px }
+  h1 { font-size:clamp(68px,18vw,121px); margin:.15em 0 .18em -.045em }
+  article p { font-size:clamp(13px,3.6vw,17px); line-height:1.82; letter-spacing:0 }
+  .read { font-size:14px; height:3em; margin-top:21px; gap:.8em }
+  footer { height:72px; min-height:72px }
+  #play svg { width:37px; height:37px; padding:8px }
+  .spectrum { display:none }
+}
+@media (min-width:520px) and (max-width:810px), (min-width:520px) and (max-aspect-ratio:11/10) {
+  main { min-height:max(100svh,944px) }
+}
+@media (max-width:420px) {
+  header { height:109px }
+  .location { font-size:12px }
+}
+@media (prefers-reduced-motion:reduce) { * { transition:none!important } }
