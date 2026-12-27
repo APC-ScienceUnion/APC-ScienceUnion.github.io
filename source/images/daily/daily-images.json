@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T16:27:56+00:00",
+  "updated_at": "2026-12-27T16:59:30+00:00",
   "providers": {
     "bing": {
-      "date": "2026-12-27",
-      "title": "北极光，伊卢利萨特上空，格陵兰岛 ",
-      "headline": "北极光，伊卢利萨特上空，格陵兰岛 ",
-      "subtitle": "冰山诞生的地方",
-      "description": "这幅北极地区的夜景拍摄于格陵兰岛西岸的伊卢利萨特。这座小城有约5000名居民，雪橇犬的数量也差不多。这里看似宁静，却是观看世界上最富变化、最壮观的自然景象之一的绝佳地点。小城坐落在伊卢利萨特冰湾边上。冰湾宛如一条巨大的冰河，一座座巨型冰山从世界上最活跃的冰川之一崩离后，沿着冰湾漂向大海。有些冰山大得能在湾里卡上好几年，高高耸立在过往船只上方，有时还会猛然翻转。近距离看去，场面蔚为壮观。而这一切，就发生在北极光下静静入睡的小城家门口。\n伊卢利萨特头顶那片绿，其实来自太阳吹来的带电粒子。它们沿地磁场落向高空，撞上氧原子，氧原子缓过劲时放出特定波长的光，约在百公里高处最常发绿。看着像云带在慢慢飘，实则粒子强弱一变，帘幕就会忽然拉长、卷起或断开。相机长曝光比肉眼更容易记下绿色，小城灯火也照常映在冰湾水面上。",
-      "copyright": "© nevereverro/Getty Images",
-      "source_page_url": "https://bing.ee123.net/img/?date=20261227&size=1920x1080&imgtype=jpg&type=json",
-      "source_image_url": "https://cn.bing.com/th?id=OHR.GreenlandAurora_ZH-CN4310467098_1920x1080.jpg",
-      "fetched_url": "https://cn.bing.com/th?id=OHR.GreenlandAurora_ZH-CN4310467098_1920x1080.jpg",
+      "date": "2026-12-28",
+      "title": "萨斯巴胡神庙，瓜廖尔堡，中央邦，印度 ",
+      "headline": "萨斯巴胡神庙，瓜廖尔堡，中央邦，印度 ",
+      "subtitle": "砂岩上的雕刻",
+      "description": "这些雕刻繁复的墙壁和石柱，位于印度中部一座规模宏大的古堡内的萨斯巴胡神庙。这对神庙据信建于11世纪末，虽在后来的战争和入侵中受损，游客至今仍能欣赏它们的艺术之美：砂岩雕成的细致塑像与华丽石柱，都是印度神庙雕刻的佳作。神庙是历史更久的瓜廖尔堡建筑群的一部分。堡垒建在一座平顶砂岩山上，比中央邦的瓜廖尔市高出近330英尺。据推测，早在5世纪，这里就已被用作堡垒；从这个居高临下的位置，人们见证了千余年来各个帝国的兴衰。\n萨斯巴胡神庙的石柱看着像整块雕成，其实常按层叠思路来搭。砂岩先被切成能搬动的块，再逐层垒起、找平，最后才在表面刻花纹。这样柱子受力靠石块自重和接触面，雕饰不必承担支撑。柱身一圈圈横带，也顺着砌缝把接缝藏进纹样里。看着满眼浮雕，真正顶住屋顶的仍是里面连续的石材。",
+      "copyright": "© ImagesofIndia/Shutterstock",
+      "source_page_url": "https://bing.ee123.net/img/?date=20261228&size=1920x1080&imgtype=jpg&type=json",
+      "source_image_url": "https://cn.bing.com/th?id=OHR.GwaliorTemple_ZH-CN4486212672_1920x1080.jpg",
+      "fetched_url": "https://cn.bing.com/th?id=OHR.GwaliorTemple_ZH-CN4486212672_1920x1080.jpg",
       "mime": "image/jpeg",
-      "local_url": "/images/daily/bing-2026-12-27-ee1b5256b630.jpg",
-      "image_path": "/images/daily/bing-2026-12-27-ee1b5256b630.jpg",
-      "bytes": 330216,
-      "sha256": "ee1b5256b630e4bb0e0e3d3cb6dfc5cfd81f40129af4adc26da06b3b3c31c135"
+      "local_url": "/images/daily/bing-2026-12-28-6ce00ee8026f.jpg",
+      "image_path": "/images/daily/bing-2026-12-28-6ce00ee8026f.jpg",
+      "bytes": 336800,
+      "sha256": "6ce00ee8026f338f5e8d64e41bc2df99fb2245b269c9c69b8f10fb500b7c0a82"
     },
     "apod": {
       "date": "2026-09-29",
@@ -37,19 +37,19 @@
       "sha256": "5b2ab38fe6757cb9e8423fddb427e4ce6f8e40aeeef131a29f5aea87131579e9"
     },
     "wikipedia": {
-      "date": "2026-12-27",
-      "title": "Yury Pen - Portrait of Marc Chagall",
-      "description": "Portrait of Marc Chagall",
-      "copyright": "Yehuda (Yury) Pen (1854—1937) · https://artmuseum.by/ru/collection/belaruskae-mastatctva-khx-pachatku-xxi-st/partret-m-z-shagala · Public domain",
-      "article_url": "https://commons.wikimedia.org/wiki/File:Yury_Pen_-_Portrait_of_Marc_Chagall.jpg",
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Yury_Pen_-_Portrait_of_Marc_Chagall.jpg",
-      "source_image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Yury_Pen_-_Portrait_of_Marc_Chagall.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "fetched_url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Yury_Pen_-_Portrait_of_Marc_Chagall.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "date": "2026-12-28",
+      "title": "Florence Cathedral seen from Piazzale Michelangelo night dllu",
+      "description": "The Florence Cathedral seen from Piazzale Michelangelo at night.",
+      "copyright": "Dllu · Own work · CC BY-SA 4.0",
+      "article_url": "https://commons.wikimedia.org/wiki/File:Florence_Cathedral_seen_from_Piazzale_Michelangelo_night_dllu.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Florence_Cathedral_seen_from_Piazzale_Michelangelo_night_dllu.jpg",
+      "source_image_url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Florence_Cathedral_seen_from_Piazzale_Michelangelo_night_dllu.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "fetched_url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Florence_Cathedral_seen_from_Piazzale_Michelangelo_night_dllu.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "mime": "image/jpeg",
-      "local_url": "/images/daily/wikipedia-2026-12-27-6a96fdc74ccf.jpg",
-      "image_path": "/images/daily/wikipedia-2026-12-27-6a96fdc74ccf.jpg",
-      "bytes": 1286215,
-      "sha256": "6a96fdc74ccf3a6f575e3408f22c7649a79b59cd387124a4daff55580e7b8225"
+      "local_url": "/images/daily/wikipedia-2026-12-28-36c6d2ad0155.jpg",
+      "image_path": "/images/daily/wikipedia-2026-12-28-36c6d2ad0155.jpg",
+      "bytes": 26087248,
+      "sha256": "36c6d2ad0155eb4130cd15ed6e9fc3c7553b91ee60c1648385904748ce6ee554"
     }
   }
 }
