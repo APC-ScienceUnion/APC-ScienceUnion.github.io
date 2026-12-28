@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T16:59:30+00:00",
+  "updated_at": "2026-12-28T20:51:04+00:00",
   "providers": {
     "bing": {
-      "date": "2026-12-28",
-      "title": "萨斯巴胡神庙，瓜廖尔堡，中央邦，印度 ",
-      "headline": "萨斯巴胡神庙，瓜廖尔堡，中央邦，印度 ",
-      "subtitle": "砂岩上的雕刻",
-      "description": "这些雕刻繁复的墙壁和石柱，位于印度中部一座规模宏大的古堡内的萨斯巴胡神庙。这对神庙据信建于11世纪末，虽在后来的战争和入侵中受损，游客至今仍能欣赏它们的艺术之美：砂岩雕成的细致塑像与华丽石柱，都是印度神庙雕刻的佳作。神庙是历史更久的瓜廖尔堡建筑群的一部分。堡垒建在一座平顶砂岩山上，比中央邦的瓜廖尔市高出近330英尺。据推测，早在5世纪，这里就已被用作堡垒；从这个居高临下的位置，人们见证了千余年来各个帝国的兴衰。\n萨斯巴胡神庙的石柱看着像整块雕成，其实常按层叠思路来搭。砂岩先被切成能搬动的块，再逐层垒起、找平，最后才在表面刻花纹。这样柱子受力靠石块自重和接触面，雕饰不必承担支撑。柱身一圈圈横带，也顺着砌缝把接缝藏进纹样里。看着满眼浮雕，真正顶住屋顶的仍是里面连续的石材。",
-      "copyright": "© ImagesofIndia/Shutterstock",
-      "source_page_url": "https://bing.ee123.net/img/?date=20261228&size=1920x1080&imgtype=jpg&type=json",
-      "source_image_url": "https://cn.bing.com/th?id=OHR.GwaliorTemple_ZH-CN4486212672_1920x1080.jpg",
-      "fetched_url": "https://cn.bing.com/th?id=OHR.GwaliorTemple_ZH-CN4486212672_1920x1080.jpg",
+      "date": "2026-12-29",
+      "title": "巧克力山，薄荷岛，菲律宾 ",
+      "headline": "巧克力山，薄荷岛，菲律宾 ",
+      "subtitle": "初尝巧克力山",
+      "description": "巧克力山散布在薄荷岛这片郁郁葱葱的土地上，是菲律宾最引人注目的自然奇观之一。数百座形状出奇一致的圆锥形山丘延伸到视野尽头，有些高达390英尺。旱季一到，山丘上的草就变成可可色，这也正是巧克力山名字的由来；等雨水回来，山丘又会恢复青绿。据推测，地壳运动将古珊瑚礁形成的石灰岩从海床抬升，随后，雨水和侵蚀作用历经数百万年，把它们塑造成这些形似鼹鼠土堆的小山丘。你或许更愿意相信当地传说：这些山丘是巨人打斗时互掷的巨石留下的，或是一个伤心的巨人落下的眼泪。\n巧克力山为什么能齐刷刷长成圆锥，关键不只在抬升，还在石灰岩怎么被水啃。雨水带点弱酸，会沿裂缝慢慢溶开岩体，先做出浅洼和地下空隙；表层再被冲刷、塌落，坡面就一点点收成相近的斜度。看着像一堆土堆，其实它们多是石灰岩骨架，外面只盖着薄土和草。旱季草枯成可可色，雨水回来又转青，变色的是草，不是山体本身。",
+      "copyright": "© Maciej Rutkowski/Getty Images",
+      "source_page_url": "https://bing.ee123.net/img/?date=20261229&size=1920x1080&imgtype=jpg&type=json",
+      "source_image_url": "https://cn.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_1920x1080.jpg",
+      "fetched_url": "https://cn.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_1920x1080.jpg",
       "mime": "image/jpeg",
-      "local_url": "/images/daily/bing-2026-12-28-6ce00ee8026f.jpg",
-      "image_path": "/images/daily/bing-2026-12-28-6ce00ee8026f.jpg",
-      "bytes": 336800,
-      "sha256": "6ce00ee8026f338f5e8d64e41bc2df99fb2245b269c9c69b8f10fb500b7c0a82"
+      "local_url": "/images/daily/bing-2026-12-29-1f72d117b05d.jpg",
+      "image_path": "/images/daily/bing-2026-12-29-1f72d117b05d.jpg",
+      "bytes": 322141,
+      "sha256": "1f72d117b05d0c50c8b16f73943537423f40bdeea6ffe44d01c04b3505d6347b"
     },
     "apod": {
       "date": "2026-09-29",
@@ -37,19 +37,19 @@
       "sha256": "5b2ab38fe6757cb9e8423fddb427e4ce6f8e40aeeef131a29f5aea87131579e9"
     },
     "wikipedia": {
-      "date": "2026-12-28",
-      "title": "Florence Cathedral seen from Piazzale Michelangelo night dllu",
-      "description": "The Florence Cathedral seen from Piazzale Michelangelo at night.",
-      "copyright": "Dllu · Own work · CC BY-SA 4.0",
-      "article_url": "https://commons.wikimedia.org/wiki/File:Florence_Cathedral_seen_from_Piazzale_Michelangelo_night_dllu.jpg",
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:Florence_Cathedral_seen_from_Piazzale_Michelangelo_night_dllu.jpg",
-      "source_image_url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Florence_Cathedral_seen_from_Piazzale_Michelangelo_night_dllu.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "fetched_url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Florence_Cathedral_seen_from_Piazzale_Michelangelo_night_dllu.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "date": "2026-12-29",
+      "title": "African striped skinks (Trachylepis striata) Malolotja",
+      "description": "African striped skinks ( Trachylepis striata ), Malolotja Nature Reserve, Eswatini",
+      "copyright": "Charles J. Sharp · Own work , from Sharp Photography, sharpphotography.co.uk · CC BY-SA 4.0",
+      "article_url": "https://commons.wikimedia.org/wiki/File:African_striped_skinks_(Trachylepis_striata)_Malolotja.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:African_striped_skinks_(Trachylepis_striata)_Malolotja.jpg",
+      "source_image_url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/African_striped_skinks_%28Trachylepis_striata%29_Malolotja.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "fetched_url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/African_striped_skinks_%28Trachylepis_striata%29_Malolotja.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "mime": "image/jpeg",
-      "local_url": "/images/daily/wikipedia-2026-12-28-36c6d2ad0155.jpg",
-      "image_path": "/images/daily/wikipedia-2026-12-28-36c6d2ad0155.jpg",
-      "bytes": 26087248,
-      "sha256": "36c6d2ad0155eb4130cd15ed6e9fc3c7553b91ee60c1648385904748ce6ee554"
+      "local_url": "/images/daily/wikipedia-2026-12-29-6dfac55f82bd.jpg",
+      "image_path": "/images/daily/wikipedia-2026-12-29-6dfac55f82bd.jpg",
+      "bytes": 15241355,
+      "sha256": "6dfac55f82bdfb00830179590366182faf5631d65c75c69451c63120c6c1c03c"
     }
   }
 }
