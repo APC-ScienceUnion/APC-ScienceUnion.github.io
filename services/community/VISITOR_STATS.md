@@ -1,5 +1,26 @@
 # Anonymous visitor statistics
 
+## Live analytics (supersedes the original rollout notes below)
+
+The management origin https://kepumanagement.apc-science.cn can only read
+GET /api/admin/analytics with the existing site owner's authenticated session.
+No token goes in the HTML. Sign in on the main site in the same browser.
+Days are Beijing calendar days (1, 7, 30); yesterday=1 ends at midnight;
+mode=all or bot overrides the default unflagged view. Optional topic filters
+the breakdown, not the site-wide ranking. Legacy counts remain inclusive.
+
+Visit events retain keyed browser and receipt hashes, topic, time, classified
+device, coarse offline IP region, referring hostname or allowlisted share tag,
+bot reason and optional progress. Events older than 65 days are purged on new
+visits. Backups and pre-existing security logs have independent retention.
+No full URL, keyword, raw UA, IP or account ID is written to traffic.
+Use utm_source=qqgroup or utm_source=wechat for channel links.
+Unattributed traffic is not evidence of a direct visit. JS-only telemetry
+cannot detect non-executing crawlers. Signs of automation are not proof.
+Install pinned offline geolocation data with npm ci --ignore-scripts.
+
+## Original counter rollout (historical)
+
 The site now uses the Shanghai API independently of the disabled community UI.
 `Caddyfile.images-only` allows only `/api/health` and `/api/visits`; it must remain
 the deployed configuration until accounts/comments are separately approved.

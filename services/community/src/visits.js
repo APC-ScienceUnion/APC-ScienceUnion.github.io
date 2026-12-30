@@ -5,7 +5,7 @@ const DAY = 86400000;
 const uuid = /^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i;
 
 // Store aggregates and pseudonymous hashes, never raw IPs, cookies, or referrers.
-export function createVisits(db, { secret, topics, now }) {
+export function createVisits(db, { secret, topics, now, analytics }) {
   db.exec(`
     CREATE TABLE IF NOT EXISTS visit_totals (
       id INTEGER PRIMARY KEY CHECK(id=1), started_at INTEGER NOT NULL,
@@ -32,7 +32,7 @@ export function createVisits(db, { secret, topics, now }) {
       visitorBasis: 'anonymous-browser', receiptRetentionHours: 24
     };
   }
-  function record(data) {
+  function record(data, context) {
     const topic = topicValue(data.topic);
     if (typeof data.visitorId !== 'string' || !uuid.test(data.visitorId) || typeof data.viewId !== 'string' || !uuid.test(data.viewId)) fail(400, '统计标识无效。');
     const visitor = hmac(secret, `visitor:${data.visitorId.toLowerCase()}`);
@@ -41,6 +41,7 @@ export function createVisits(db, { secret, topics, now }) {
       db.prepare('DELETE FROM visit_receipts WHERE expires_at<=?').run(now());
       if (db.prepare('INSERT OR IGNORE INTO visit_receipts VALUES (?,?)').run(receipt, now() + DAY).changes) {
         db.prepare('INSERT OR IGNORE INTO visit_totals (id,started_at) VALUES (1,?)').run(now());
+        analytics?.record(data,receipt,context);
         const fresh = db.prepare('INSERT OR IGNORE INTO visit_browsers VALUES (?)').run(visitor).changes;
         db.prepare('UPDATE visit_totals SET views=views+1, visitors=visitors+? WHERE id=1').run(fresh);
         db.prepare('INSERT INTO visit_pages VALUES (?,1) ON CONFLICT(topic) DO UPDATE SET views=views+1').run(topic);

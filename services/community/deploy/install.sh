@@ -10,7 +10,8 @@ install -d -o apc-community -g apc-community -m 700 /var/lib/apc-community
 install -d -m 755 /opt/apc-community/releases /srv/apc-media
 RELEASE="/opt/apc-community/releases/$(date -u +%Y%m%dT%H%M%SZ)"
 install -d -m 755 "$RELEASE"
-cp -R "$APP_SOURCE/src" "$APP_SOURCE/package.json" "$RELEASE/"
+cp -R "$APP_SOURCE/src" "$APP_SOURCE/package.json" "$APP_SOURCE/package-lock.json" "$RELEASE/"
+npm ci --prefix "$RELEASE" --ignore-scripts --omit=dev --no-audit --no-fund
 ln -sfn "$RELEASE" /opt/apc-community/current
 install -m 644 "$APP_SOURCE/deploy/community.service" /etc/systemd/system/apc-community.service
 install -m 644 "$APP_SOURCE/deploy/backup.service" /etc/systemd/system/apc-community-backup.service

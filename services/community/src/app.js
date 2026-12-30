@@ -3,6 +3,7 @@ import { readFileSync } from 'node:fs';
 import { openDatabase, transaction } from './db.js';
 import { codeMessage } from './mail.js';
 import { createVisits } from './visits.js';
+import { createAnalytics } from './analytics.js';
 import { createReviews } from './reviews.js';
 import { createAudit } from './audit.js';
 import { createIdentityStore } from './identity-store.js';
@@ -33,9 +34,11 @@ export async function createApp(config, { sendMail, now = Date.now, identityProv
   }
   const dummyHash = await hashPassword(randomBytes(32).toString('hex'));
   const cookieName = config.production ? '__Host-apc_session' : 'apc_session';
-  const topics = config.topicsFile ? new Set(JSON.parse(readFileSync(config.topicsFile, 'utf8')).topics) : null;
+  const manifest = config.topicsFile ? JSON.parse(readFileSync(config.topicsFile, 'utf8')) : null;
+  const topics = manifest ? new Set(manifest.topics) : null;
   if (config.production && (!topics || !topics.size)) throw new Error('Production requires a nonempty article manifest.');
-  const visits = createVisits(db, { secret: config.secret, topics, now });
+  const analytics = createAnalytics(db, config.secret, now, manifest?.articles);
+  const visits = createVisits(db, { secret: config.secret, topics, now, analytics });
   let passwordJobs = 0;
   const passwordWork = async fn => {
     if (passwordJobs >= 4) fail(429, '登录请求较多，请稍后重试。');
@@ -133,7 +136,9 @@ export async function createApp(config, { sendMail, now = Date.now, identityProv
     res.setHeader('Vary', 'Origin');
     const origin = req.headers.origin;
     try {
-      if (origin && !config.origins.includes(origin)) fail(403, '不允许的来源。');
+      const dashboard = origin === 'https://kepumanagement.apc-science.cn' &&
+        req.url.split('?')[0] === '/api/admin/analytics' && req.method === 'GET';
+      if (origin && !dashboard && !config.origins.includes(origin)) fail(403, '不允许的来源。');
       if (origin) {
         res.setHeader('Access-Control-Allow-Origin', origin);
         res.setHeader('Access-Control-Allow-Credentials', 'true');
@@ -161,7 +166,17 @@ export async function createApp(config, { sendMail, now = Date.now, identityProv
       if (req.method === 'GET' && route === '/api/visits') return json(res, 200, visits.read(url.searchParams.get('topic') || '/'));
       if (req.method === 'POST' && route === '/api/visits') {
         rate(`visits:${ip}`, 60, MINUTE);
-        return json(res, 200, visits.record(await body(req)));
+        return json(res, 200, visits.record(await body(req), {ip,ua:req.headers['user-agent']||''}));
+      }
+      if (req.method === 'POST' && route === '/api/visits/read') {
+        rate(`read:${ip}`, 120, MINUTE);
+        analytics.reading(await body(req));
+        return json(res,200,{ok:true});
+      }
+      if (req.method === 'GET' && route === '/api/admin/analytics') {
+        if(requireUser(req).role!=='admin')fail(403,'仅站长可查看统计。');
+        rate(`analytics:${ip}`, 40, MINUTE);
+        return json(res,200,analytics.report(url.searchParams));
       }
       if (req.method === 'GET' && route === '/api/stats') return json(res, 200, { registeredUsers: db.prepare(config.requireVerifiedIdentity
         ? 'SELECT count(*) AS count FROM users u JOIN verified_identities i ON i.user_id=u.id'

@@ -50,6 +50,7 @@ jobs:
             echo 'Server URLs require APC_SERVER_ENABLED=true so images and article permissions are synced before publication.'
             exit 1
           fi
+          npm ci --prefix services/community --ignore-scripts --no-audit --no-fund
           npm test --prefix services/community
           node --test tests/test_server_assets.js tests/test_upload_images.js tests/test_visitor_count.js
           python tools/localize_gallery_images.py --check

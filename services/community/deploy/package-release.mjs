@@ -9,7 +9,7 @@ const source=fileURLToPath(new URL('../',import.meta.url));
 const target=path.resolve(process.argv[2]||'');
 if(!process.argv[2]||existsSync(target))throw new Error('Pass a new, nonexistent output directory.');
 const files=[
-  'package.json',
+  'package.json','package-lock.json','src/analytics.js',
   ...['app','audit','authing-phone','backup','config','db','identity-config','identity-store','mail','moderation','reviews','security','server','visits'].map(name=>`src/${name}.js`),
   'src/moderation-lexicon.json','src/moderation-LICENSE.txt',
   ...['install.sh','community.service','backup.service','backup.timer','Caddyfile','Caddyfile.images-only','Caddyfile.staging'].map(name=>`deploy/${name}`)
