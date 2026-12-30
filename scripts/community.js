@@ -33,5 +33,12 @@ hexo.extend.helper.register('community_api_url', function () {
   return value;
 });
 hexo.extend.generator.register('community-topics', function (locals) {
-  return { path: 'community-topics.json', data: JSON.stringify({ version: 1, topics: [...new Set(locals.posts.toArray().map(topicFor))].sort() }) };
+  const articles = {};
+  for (const post of locals.posts.toArray()) {
+    const topic = topicFor(post);
+    if (!articles[topic] || post.lang !== 'en') articles[topic] = {
+      title: post.title, category: post.categories?.toArray?.()[0]?.name || '未分类', path: '/' + post.path
+    };
+  }
+  return { path: 'community-topics.json', data: JSON.stringify({ version: 1, topics: Object.keys(articles).sort(), articles }) };
 });

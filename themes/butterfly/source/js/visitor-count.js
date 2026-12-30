@@ -15,6 +15,50 @@
     message('—'); note(english ? 'Preview · not counted' : '本地/预览页面不计数'); return;
   }
   const key = location.pathname;
+  function attribution() {
+    let ref = '', tag = '';
+    try {
+      const url = new URL(document.referrer);
+      if (['https:', 'http:'].includes(url.protocol)) ref = url.hostname;
+    } catch {}
+    try {
+      const src = new URLSearchParams(location.search).get('utm_source')?.toLowerCase();
+      if (['qq','qqgroup','wechat','weixin','weibo','bilibili','zhihu','douyin','xiaohongshu'].includes(src)) tag = src;
+    } catch {}
+    return { ref, tag, automation: window.navigator?.webdriver === true };
+  }
+  function trackReading(viewId) {
+    const article = document.querySelector?.('#article-container');
+    if (!article || script.dataset.topic === '/') return;
+    let since = performance.now(), elapsed = 0, depth = 0, last = '';
+    function measure() {
+      if (document.hidden) return;
+      const rect = article.getBoundingClientRect();
+      if (rect.height > 0) depth = Math.max(depth, Math.min(100, Math.round((innerHeight - rect.top) * 100 / rect.height)));
+    }
+    function report() {
+      const now = performance.now();
+      if (since !== null) elapsed += now - since;
+      since = document.hidden ? null : now;
+      measure();
+      const body = JSON.stringify({viewId, seconds: Math.min(3600, Math.floor(elapsed / 1000)), depth});
+      if (last === body) return;
+      last = body;
+      fetch(script.dataset.api + '/api/visits/read', {
+        method: 'POST', credentials: 'omit', referrerPolicy: 'no-referrer', keepalive: true,
+        headers: {'Content-Type':'application/json','X-Community-Request':'1'}, body
+      }).catch(() => { last = ''; });
+    }
+    measure();
+    if (document.hidden) since = null;
+    window.addEventListener('scroll', measure, {passive:true});
+    window.addEventListener('pagehide', report);
+    document.addEventListener('visibilitychange', () => {
+      if (document.hidden) report();
+      else since = performance.now();
+    });
+    for (const delay of [10000, 60000, 300000]) setTimeout(() => { if (!document.hidden) report(); }, delay);
+  }
   const state = window.apcVisitState || (window.apcVisitState = new Map());
   async function count() {
     message(english ? 'Loading…' : '加载中…');
@@ -30,16 +74,18 @@
           const controller = new AbortController();
           const timeout = setTimeout(() => controller.abort(), 8000);
           try {
+            const viewId = crypto.randomUUID();
             const response = await fetch(script.dataset.api + '/api/visits', {
               method: 'POST', credentials: 'omit', referrerPolicy: 'no-referrer',
               headers: { 'Content-Type': 'application/json', 'X-Community-Request': '1' },
-              body: JSON.stringify({ topic: script.dataset.topic, visitorId, viewId: crypto.randomUUID() }),
+              body: JSON.stringify({ topic: script.dataset.topic, visitorId, viewId, ...attribution() }),
               signal: controller.signal
             });
             if (!response.ok) throw new Error('Statistics unavailable');
             const result = await response.json();
             if (!['siteVisitors', 'siteViews', 'pageViews'].every(field => Number.isSafeInteger(result[field]) && result[field] >= 0)
               || !result.startedAt || !Number.isFinite(Date.parse(result.startedAt))) throw new Error('Invalid statistics');
+            trackReading(viewId);
             return result;
           } finally { clearTimeout(timeout); }
         })());

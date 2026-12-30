@@ -126,6 +126,7 @@
     ])details.append(el('p','apc-muted',t(zh,en)));
     const providers=el('details','apc-privacy-services'); providers.append(el('summary','',t('第三方服务','Third-party services')));
     providers.append(el('p','apc-muted',t('Resend 接收邮箱及验证码邮件内容以投递邮件；Authing 与微信处理你授权的手机号以完成身份验证。','Resend receives your email address and verification email content to deliver messages. Authing and WeChat process your authorized phone for identity verification.'))); details.append(providers);
+    box.append(el('p','apc-muted',t('网站使用匿名浏览器标识，统计来源域名、分享渠道、设备类型、粗略地域、可见时长和阅读进度，用于内容分析与识别自动访问。统计明细保留 65 天，不采集来源网址参数或搜索词。','Analytics uses a pseudonymous browser ID, referring domain, share channel, device type, rough region, visible time and scroll progress to analyze readership and detect automation. Event retention: 65 days. No referring queries or search terms.')));
     const contact=el('p','apc-muted',t('个人信息查询、更正、删除或注销申请，请','For requests to access, correct or delete personal information, or close an account, ')), link=el('a','',t('联系站长','contact the site owner'));
     link.href=english()?'/en/about/':'/about/'; contact.append(link); details.append(contact);
     parent.append(details);
