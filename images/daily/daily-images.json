@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T17:42:11+00:00",
+  "updated_at": "2026-12-31T17:55:44+00:00",
   "providers": {
     "bing": {
-      "date": "2026-12-31",
-      "title": "跨年夜午夜的大本钟，伦敦，英格兰 ",
-      "headline": "跨年夜午夜的大本钟，伦敦，英格兰 ",
-      "subtitle": "再见，2026！",
-      "description": "午夜钟声响起，旧的一年落下帷幕。大本钟的钟声是伦敦庆祝活动的一大标志，也拉开了盛大烟花表演的序幕，焰火随即点亮城市天际线。自1863年以来，英国国会大厦附近这座著名的钟楼一直为伦敦市民报时；而从1923年起，跨年夜的钟声通过广播传得更远，邀请世界各地的人们在分针走向12点时一同倒数。无论你以焰火告别旧年，唱起《友谊地久天长》，观看时报广场水晶球降落仪式，还是参与世界各地数不尽的其他跨年传统，我们都祝你新年快乐。明年见！\n大本钟报时准，靠的不是把钟摆做得多精巧，而是给摆锤“加减硬币”。钟摆热胀冷缩会变长变短，走时就跟着偏；工人便在摆锤上添减旧便士，微调重心，让每次摆动尽量稳住。看着像临时凑合，其实这套办法很灵敏，加一枚硬币，一天大约能改快零点四秒。后来钟楼改用电子调速，钟面仍由那套机械传动带着走。",
-      "copyright": "© oversnap/Getty Images",
-      "source_page_url": "https://bing.ee123.net/img/?date=20261231&size=1920x1080&imgtype=jpg&type=json",
-      "source_image_url": "https://cn.bing.com/th?id=OHR.LondonNYE_ZH-CN5407461757_1920x1080.jpg",
-      "fetched_url": "https://cn.bing.com/th?id=OHR.LondonNYE_ZH-CN5407461757_1920x1080.jpg",
+      "date": "2027-01-01",
+      "title": "在树上休息的狮子，塞伦盖蒂国家公园，坦桑尼亚 ",
+      "headline": "在树上休息的狮子，塞伦盖蒂国家公园，坦桑尼亚 ",
+      "subtitle": "新年小憩",
+      "description": "狮子也许是热带草原上的霸主，但连这些大猫也需要时间休息、恢复体力。虽然狮子大部分时间都待在地面上，塞伦盖蒂国家公园的狮子却也很会爬树。无论是为了躲避叮咬的昆虫、占据高处观察猎物，还是像今天图片中的狮群一样，把吼声换成鼾声，在塞伦盖蒂各处的树梢上都常能看到狮子。有游客曾看到多达12只狮子在同一棵金合欢类树上休息。要是你的元旦也过得这般悠闲，这群狮子可就和你想到一块儿去了。有时，新一年的最好开场，就是放慢脚步，舒服地歇一歇，为新年里不知会遇到的种种冒险养足精神。\n狮子能这样摊着睡，靠的不是蛮力，而是爪子和肩带。它们的前爪有可伸缩的利爪，平时收在鞘里，攀爬时才伸出来扣住树皮；肩肘关节又很松，能把体重分给几根粗枝。看着像随手一挂，其实肌腱和韧带一直在轻轻拉住身体，睡沉了也不容易滑落。这类大猫一天可休息近二十小时，上树只是把这份习惯搬到了金合欢类树上。",
+      "copyright": "© Photoservice/Getty Images Plus",
+      "source_page_url": "https://bing.ee123.net/img/?date=20270101&size=1920x1080&imgtype=jpg&type=json",
+      "source_image_url": "https://cn.bing.com/th?id=OHR.TreeLions_ZH-CN7162636551_1920x1080.jpg",
+      "fetched_url": "https://cn.bing.com/th?id=OHR.TreeLions_ZH-CN7162636551_1920x1080.jpg",
       "mime": "image/jpeg",
-      "local_url": "/images/daily/bing-2026-12-31-6af101fe32c2.jpg",
-      "image_path": "/images/daily/bing-2026-12-31-6af101fe32c2.jpg",
-      "bytes": 335989,
-      "sha256": "6af101fe32c2e64953f8b769f978b66b6c493dc24e39850b25e74e5c862e5f53"
+      "local_url": "/images/daily/bing-2027-01-01-f521710e6267.jpg",
+      "image_path": "/images/daily/bing-2027-01-01-f521710e6267.jpg",
+      "bytes": 335214,
+      "sha256": "f521710e62678c760db1bf0d5d47f57e3bc4483e878dd5eab7255dc9536e6b93"
     },
     "apod": {
       "date": "2026-09-29",
@@ -37,19 +37,19 @@
       "sha256": "5b2ab38fe6757cb9e8423fddb427e4ce6f8e40aeeef131a29f5aea87131579e9"
     },
     "wikipedia": {
-      "date": "2026-12-31",
-      "title": "Spanish: Jacobo I de Inglaterra King James I of England title QS:P1476,es:\"Jacobo I de Inglaterra \" label QS:Les,\"Jacobo I de Inglaterra \" label QS:Len,\"King James I of England\" label QS:Lnl,\"Portret van koning James I van Engeland (1566-1625)\"",
-      "description": "",
-      "copyright": "Attributed to John de Critz · Prado image · Public domain",
-      "article_url": "https://commons.wikimedia.org/wiki/File:JamesIEngland.jpg",
-      "source_page_url": "https://commons.wikimedia.org/wiki/File:JamesIEngland.jpg",
-      "source_image_url": "https://upload.wikimedia.org/wikipedia/commons/6/63/JamesIEngland.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "fetched_url": "https://upload.wikimedia.org/wikipedia/commons/6/63/JamesIEngland.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "date": "2027-01-01",
+      "title": "Masked lapwing (Vanellus miles miles) Darwin",
+      "description": "Masked lapwing ( Vanellus miles miles ), George Brown Botanic Gardens, Darwin, NT, Australia",
+      "copyright": "Charles J. Sharp · Own work , from Sharp Photography, sharpphotography.co.uk · CC BY-SA 4.0",
+      "article_url": "https://commons.wikimedia.org/wiki/File:Masked_lapwing_(Vanellus_miles_miles)_Darwin.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Masked_lapwing_(Vanellus_miles_miles)_Darwin.jpg",
+      "source_image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Masked_lapwing_%28Vanellus_miles_miles%29_Darwin.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "fetched_url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Masked_lapwing_%28Vanellus_miles_miles%29_Darwin.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "mime": "image/jpeg",
-      "local_url": "/images/daily/wikipedia-2026-12-31-8bf864531536.jpg",
-      "image_path": "/images/daily/wikipedia-2026-12-31-8bf864531536.jpg",
-      "bytes": 3681796,
-      "sha256": "8bf8645315369b2b4c4401eaaa502af341b663246f954ca11752a2e9b9348b1d"
+      "local_url": "/images/daily/wikipedia-2027-01-01-1abb9035fe46.jpg",
+      "image_path": "/images/daily/wikipedia-2027-01-01-1abb9035fe46.jpg",
+      "bytes": 10646571,
+      "sha256": "1abb9035fe46bb20babc6baccf9c1a0f0b373732c221a1eb9060306e88805a00"
     }
   }
 }
